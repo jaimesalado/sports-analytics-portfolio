@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaime Salado | Portafolio de Análisis de Datos e IA Deportiva</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 720px;
+    }
+    h2 {
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+    .tag {
+      font-size: 0.8rem;
+      background: rgba(34, 197, 94, 0.14);
+      color: #86efac;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1rem;
+    }
+    .highlights {
+      list-style: none;
+      margin: 1rem 0 1.4rem;
+      display: grid;
+      gap: 0.6rem;
+    }
+    .highlights li {
+      padding-left: 1.25rem;
+      position: relative;
+      color: var(--muted);
+    }
+    .highlights li::before {
+      content: "•";
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+    .highlights strong {
+      color: var(--text);
+    }
+    .uses-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.9rem;
+      margin: 1.25rem 0 1.5rem;
+    }
+    .use-box {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+    }
+    .use-box h3 {
+      font-size: 0.95rem;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+    .use-box p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #082f49;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 0.7rem 1.2rem;
+      border-radius: 10px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+    .note {
+      margin-top: 0.85rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Sports Data &amp; IA Aplicada al Deporte</span>
+      <h1>Jaime Salado Muñoz</h1>
+      <p class="subtitle">
+        Analista de Datos formado en Big Data Deportivo e Inteligencia Artificial aplicada al deporte.
+        Enfoque orientado a scouting, rendimiento y apoyo a la toma de decisiones en clubes y proyectos deportivos.
+      </p>
+    </header>
+
+    <section>
+      <h2>Proyectos</h2>
+
+      <article class="card">
+        <div class="card-header">
+          <h3>Radiografía ofensiva y juego aéreo en LaLiga 24/25</h3>
+          <span class="tag">Informe de visualización en PDF</span>
+        </div>
+        <p class="meta">
+          <strong>Entorno:</strong> Databricks &nbsp;|&nbsp;
+          <strong>Dataset:</strong> laliga202425.csv (1ª División, temporada 2024-2025) &nbsp;|&nbsp;
+          <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
+        </p>
+        <p>
+          Exploración y visualización de métricas clave de la temporada para traducir datos estadísticos en lecturas
+          útiles para el análisis de jugadores y planteamientos tácticos.
+        </p>
+
+        <ul class="highlights">
+          <li><strong>Producción goleadora y reparto por posición:</strong> 57,6 % delanteros, 30,5 % centrocampistas y 11,9 % defensas, con Kylian Mbappé liderando la tabla anotadora (31 goles).</li>
+          <li><strong>Dominio aéreo en defensa:</strong> Ranking de defensas con más duelos aéreos ganados, encabezado por Antonio Raíllo (132).</li>
+          <li><strong>Eficiencia vs. volumen:</strong> Gráficos de dispersión (<em>Goles/Asistencias</em> y <em>Tiros/Goles</em>) para identificar perfiles ofensivos completos y finalizadores eficientes más allá del volumen bruto.</li>
+        </ul>
+
+        <div class="uses-grid">
+          <div class="use-box">
+            <h3>Scouting y mercado</h3>
+            <p>Valorar rendimiento, eficiencia ofensiva y fiabilidad aérea al evaluar perfiles o refuerzos.</p>
+          </div>
+          <div class="use-box">
+            <h3>Cuerpo técnico</h3>
+            <p>Preparar estrategias defensivas ante amenazas rivales y trabajar acciones a balón parado.</p>
+          </div>
+          <div class="use-box">
+            <h3>Medios y análisis</h3>
+            <p>Contextualizar el rendimiento individual y de demarcaciones más allá del marcador.</p>
+          </div>
+        </div>
+
+        <a class="btn" href="./laliga-24-25-databricks.pdf" target="_blank" rel="noopener noreferrer">
+          Abrir informe en PDF
+        </a>
+        <p class="note">Nota: Este proyecto corresponde a un informe de visualización y lectura de datos en PDF (no incluye código).</p>
+      </article>
+    </section>
+
+    <footer>
+      Portafolio de Análisis de Datos e IA Aplicada al Deporte · Jaime Salado Muñoz
+    </footer>
+  </div>
+</body>
+</html>
