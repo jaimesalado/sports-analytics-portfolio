@@ -353,7 +353,22 @@
           >
             <span>1. Radiografía ofensiva y juego aéreo en LaLiga 24/25</span>
             <span class="index-right">
-              <span class="index-meta">Databricks · PDF</span>
+              <span class="index-meta">Databricks · Visualización</span>
+              <span class="index-state">Abrir</span>
+            </span>
+          </button>
+        </li>
+        <li>
+          <button
+            type="button"
+            class="index-btn"
+            data-target="proyecto-2"
+            aria-expanded="false"
+            aria-controls="proyecto-2"
+          >
+            <span>2. Análisis de Datos LaLiga 2024-2025 con PySpark en Databricks</span>
+            <span class="index-right">
+              <span class="index-meta">PySpark · Databricks</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
@@ -417,6 +432,60 @@
           Si tu dispositivo o navegador no muestra el visor integrado, puedes
           <a class="inline-link" href="./laliga-24-25-databricks.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>.
           (Informe de visualización y lectura de datos; no incluye código).
+        </p>
+      </article>
+
+      <article id="proyecto-2" class="card">
+        <div class="card-header">
+          <h3>Análisis de Datos LaLiga 2024-2025 con PySpark en Databricks</h3>
+          <div class="card-actions">
+            <span class="tag">100/100 pts · Práctica PySpark</span>
+            <button type="button" class="close-btn" data-close="proyecto-2">Cerrar</button>
+          </div>
+        </div>
+        <p class="meta">
+          <strong>Motor:</strong> PySpark · Spark SQL en Databricks &nbsp;|&nbsp;
+          <strong>Dataset:</strong> laliga202425.csv (617 jugadores · 83 columnas) &nbsp;|&nbsp;
+          <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
+        </p>
+        <p>
+          Resolución de 10 ejercicios progresivos sobre el dataset de estadísticas de LaLiga 2024-2025 aplicando
+          transformaciones y agregaciones del API de DataFrames de Spark.
+        </p>
+
+        <ul class="highlights">
+          <li><strong>Exploración y agregaciones por equipo:</strong> Inspección de esquema y estadísticos descriptivos, goles por equipo (con tratamiento de nulos) y pases exitosos en campo contrario (liderados por Barcelona con 12.945 y Real Madrid con 11.735).</li>
+          <li><strong>Filtrado multicondición y columnas calculadas:</strong> Detección de defensas con más de 2.500 minutos y al menos 4 goles (Leandro Cabrera, Óscar Mingueza y Dani Vivian), cálculo de porcentaje de éxito en duelos aéreos y suma de goles + asistencias (encabezada por Mbappé con 34).</li>
+          <li><strong>Funciones reutilizables, Window y tablas pivote:</strong> Función propia con <code>F.upper()</code>, <code>Window.partitionBy("team")</code> para el máximo pasador en campo contrario por club y <code>groupBy().pivot().count()</code> para el reparto de jugadores por equipo y posición.</li>
+        </ul>
+
+        <div class="uses-grid">
+          <div class="use-box">
+            <h4>Scouting y perfiles</h4>
+            <p>Cruzar minutos, aportación ofensiva y porcentajes en duelos para detectar perfiles diferenciales.</p>
+          </div>
+          <div class="use-box">
+            <h4>Análisis de plantilla</h4>
+            <p>Evaluar distribución posicional por club y concentración de pases en campo rival.</p>
+          </div>
+          <div class="use-box">
+            <h4>Data engineering</h4>
+            <p>Estandarizar columnas, tratar nulos y estructurar consultas limpias y reutilizables en Spark.</p>
+          </div>
+        </div>
+
+        <div class="pdf-viewer-wrap">
+          <embed
+            class="pdf-frame"
+            data-src="./practica-m2-pyspark-laliga-24-25.pdf#toolbar=1&amp;navpanes=0"
+            type="application/pdf"
+            title="Práctica Individual M2 PySpark LaLiga 2024-2025 en Databricks"
+          />
+        </div>
+        <p class="note">
+          Si tu dispositivo o navegador no muestra el visor integrado, puedes
+          <a class="inline-link" href="./practica-m2-pyspark-laliga-24-25.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>.
+          (Memoria de práctica en PDF con extractos y resultados en Databricks).
         </p>
       </article>
     </section>
