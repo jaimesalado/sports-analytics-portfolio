@@ -15,6 +15,7 @@
       --border: #334155;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
@@ -31,7 +32,7 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 2rem;
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
     }
     .hero-top {
       display: flex;
@@ -101,6 +102,47 @@
     .credentials strong {
       color: var(--text);
     }
+    .index-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.35rem 1.75rem;
+      margin-bottom: 2rem;
+    }
+    .index-box h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.85rem;
+      color: var(--text);
+    }
+    .index-list {
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+    }
+    .index-link {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 0.85rem;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid transparent;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.94rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .index-link:hover {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.08);
+    }
+    .index-meta {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
     h2.section-title {
       font-size: 1.4rem;
       margin-bottom: 1rem;
@@ -112,6 +154,7 @@
       border-radius: 16px;
       padding: 1.75rem;
       margin-bottom: 1.5rem;
+      scroll-margin-top: 1.25rem;
     }
     .card-header {
       display: flex;
@@ -243,10 +286,22 @@
       </p>
     </header>
 
+    <nav class="index-box" aria-label="Índice de proyectos">
+      <h2>Índice de proyectos</h2>
+      <ul class="index-list">
+        <li>
+          <a class="index-link" href="#proyecto-1">
+            <span>1. Radiografía ofensiva y juego aéreo en LaLiga 24/25</span>
+            <span class="index-meta">Databricks · PDF</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
     <section>
       <h2 class="section-title">Proyectos</h2>
 
-      <article class="card">
+      <article id="proyecto-1" class="card">
         <div class="card-header">
           <h3>Radiografía ofensiva y juego aéreo en LaLiga 24/25</h3>
           <span class="tag">Informe de visualización en PDF</span>
