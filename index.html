@@ -388,6 +388,21 @@
             </span>
           </button>
         </li>
+        <li>
+          <button
+            type="button"
+            class="index-btn"
+            data-target="proyecto-4"
+            aria-expanded="false"
+            aria-controls="proyecto-4"
+          >
+            <span>4. Consultas sobre Datos de Fútbol con MongoDB (LaLiga 18/19)</span>
+            <span class="index-right">
+              <span class="index-meta">NoSQL · MongoDB</span>
+              <span class="index-state">Abrir</span>
+            </span>
+          </button>
+        </li>
       </ul>
     </nav>
 
@@ -555,6 +570,60 @@
           Si tu dispositivo o navegador no muestra el visor integrado, puedes
           <a class="inline-link" href="./practica-m3t1-mysql-laliga-17-18.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>.
           (Memoria de práctica en PDF con consultas y resultados en MySQL).
+        </p>
+      </article>
+
+      <article id="proyecto-4" class="card">
+        <div class="card-header">
+          <h3>Consultas sobre Datos de Fútbol con MongoDB (LaLiga 18/19)</h3>
+          <div class="card-actions">
+            <span class="tag">4 consultas · MongoDB</span>
+            <button type="button" class="close-btn" data-close="proyecto-4">Cerrar</button>
+          </div>
+        </div>
+        <p class="meta">
+          <strong>Motor:</strong> MongoDB &nbsp;|&nbsp;
+          <strong>Colección:</strong> temporada1819 (LaLiga SP1, temporada 2018-2019 · 380 documentos) &nbsp;|&nbsp;
+          <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
+        </p>
+        <p>
+          Resolución de 4 consultas sobre documentos JSON (un partido por documento) de LaLiga 2018-2019 utilizando
+          recuentos con y sin filtro, proyecciones explícitas y operadores de comparación.
+        </p>
+
+        <ul class="highlights">
+          <li><strong>Recuento de documentos:</strong> Dimensionado de la colección completa con <code>countDocuments({})</code> (380 partidos de la temporada) y filtrado por localía del Betis con <code>"HomeTeam": "Betis"</code> (19 partidos en casa).</li>
+          <li><strong>Filtro múltiple y proyección:</strong> Localización de la fecha del cruce Valladolid como local y Barcelona como visitante (<code>25/08/2018</code>) usando <code>find()</code> y proyección para mostrar solo <code>Date</code> ocultando <code>_id</code>.</li>
+          <li><strong>Operadores de comparación:</strong> Identificación de 2 partidos con marcadores amplios de ambos equipos mediante <code>$gt: 4</code> en goles locales y <code>$gte: 2</code> en goles visitantes: Barcelona 8-2 Huesca (02/09/2018) y Sevilla 5-2 Real Sociedad (10/03/2019).</li>
+        </ul>
+
+        <div class="uses-grid">
+          <div class="use-box">
+            <h4>Datos no estructurados / JSON</h4>
+            <p>Consultar colecciones documentales de partidos o eventos deportivos extrayendo solo los campos necesarios.</p>
+          </div>
+          <div class="use-box">
+            <h4>Detección de partidos atípicos</h4>
+            <p>Filtrar encuentros con umbrales numéricos concretos, como partidos abiertos o de alto intercambio de goles.</p>
+          </div>
+          <div class="use-box">
+            <h4>Seguimiento por equipo</h4>
+            <p>Consultar fechas, cruces y registros de un club en casa o fuera de forma ágil.</p>
+          </div>
+        </div>
+
+        <div class="pdf-viewer-wrap">
+          <embed
+            class="pdf-frame"
+            data-src="./practica-m3t2-mongodb-laliga-18-19.pdf#toolbar=1&amp;navpanes=0"
+            type="application/pdf"
+            title="M3T2 Ejercicio Práctico 1 Consultas sobre Datos de Fútbol con MongoDB"
+          />
+        </div>
+        <p class="note">
+          Si tu dispositivo o navegador no muestra el visor integrado, puedes
+          <a class="inline-link" href="./practica-m3t2-mongodb-laliga-18-19.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>.
+          (Memoria de práctica en PDF con consultas y resultados en MongoDB).
         </p>
       </article>
     </section>
