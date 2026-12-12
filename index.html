@@ -107,54 +107,86 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 1.35rem 1.75rem;
-      margin-bottom: 2rem;
+      margin-bottom: 1.75rem;
     }
-    .index-box h2 {
-      font-size: 1.1rem;
-      margin-bottom: 0.85rem;
-      color: var(--text);
-    }
-    .index-list {
-      list-style: none;
-      display: grid;
-      gap: 0.5rem;
-    }
-    .index-link {
+    .index-header {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 0.5rem;
-      padding: 0.6rem 0.85rem;
-      border-radius: 10px;
-      background: rgba(15, 23, 42, 0.55);
-      border: 1px solid transparent;
+      margin-bottom: 0.85rem;
+    }
+    .index-box h2 {
+      font-size: 1.15rem;
       color: var(--text);
-      text-decoration: none;
-      font-size: 0.94rem;
+    }
+    .index-hint {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .index-list {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+    }
+    .index-btn {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 0.95rem;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+      text-align: left;
+      cursor: pointer;
       transition: border-color 0.15s ease, background 0.15s ease;
     }
-    .index-link:hover {
+    .index-btn:hover,
+    .index-btn[aria-expanded="true"] {
       border-color: var(--accent);
-      background: rgba(56, 189, 248, 0.08);
+      background: rgba(56, 189, 248, 0.1);
+    }
+    .index-right {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
     }
     .index-meta {
       font-size: 0.8rem;
       color: var(--accent);
       font-weight: 600;
     }
-    h2.section-title {
-      font-size: 1.4rem;
-      margin-bottom: 1rem;
-      color: var(--text);
+    .index-state {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .projects-empty {
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.94rem;
     }
     .card {
+      display: none;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 1.75rem;
       margin-bottom: 1.5rem;
       scroll-margin-top: 1.25rem;
+    }
+    .card.is-open {
+      display: block;
     }
     .card-header {
       display: flex;
@@ -167,6 +199,11 @@
     .card-header h3 {
       font-size: 1.2rem;
     }
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
     .tag {
       font-size: 0.8rem;
       background: rgba(34, 197, 94, 0.14);
@@ -174,6 +211,20 @@
       border: 1px solid rgba(34, 197, 94, 0.3);
       padding: 0.2rem 0.65rem;
       border-radius: 999px;
+    }
+    .close-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 8px;
+      padding: 0.25rem 0.6rem;
+      font-size: 0.82rem;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .close-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
     }
     .meta {
       color: var(--muted);
@@ -287,24 +338,41 @@
     </header>
 
     <nav class="index-box" aria-label="Índice de proyectos">
-      <h2>Índice de proyectos</h2>
+      <div class="index-header">
+        <h2>Índice de proyectos</h2>
+        <span class="index-hint">Pulsa un proyecto para abrir su detalle y visor</span>
+      </div>
       <ul class="index-list">
         <li>
-          <a class="index-link" href="#proyecto-1">
+          <button
+            type="button"
+            class="index-btn"
+            data-target="proyecto-1"
+            aria-expanded="false"
+            aria-controls="proyecto-1"
+          >
             <span>1. Radiografía ofensiva y juego aéreo en LaLiga 24/25</span>
-            <span class="index-meta">Databricks · PDF</span>
-          </a>
+            <span class="index-right">
+              <span class="index-meta">Databricks · PDF</span>
+              <span class="index-state">Abrir</span>
+            </span>
+          </button>
         </li>
       </ul>
     </nav>
 
-    <section>
-      <h2 class="section-title">Proyectos</h2>
+    <section aria-label="Detalle de proyectos">
+      <p id="empty-state" class="projects-empty">
+        Selecciona un proyecto en el índice superior para ver su resumen y el informe en PDF.
+      </p>
 
       <article id="proyecto-1" class="card">
         <div class="card-header">
           <h3>Radiografía ofensiva y juego aéreo en LaLiga 24/25</h3>
-          <span class="tag">Informe de visualización en PDF</span>
+          <div class="card-actions">
+            <span class="tag">Informe de visualización en PDF</span>
+            <button type="button" class="close-btn" data-close="proyecto-1">Cerrar</button>
+          </div>
         </div>
         <p class="meta">
           <strong>Entorno:</strong> Databricks &nbsp;|&nbsp;
@@ -340,7 +408,7 @@
         <div class="pdf-viewer-wrap">
           <embed
             class="pdf-frame"
-            src="./laliga-24-25-databricks.pdf#toolbar=1&amp;navpanes=0"
+            data-src="./laliga-24-25-databricks.pdf#toolbar=1&amp;navpanes=0"
             type="application/pdf"
             title="Informe de visualización LaLiga 24/25 en Databricks"
           />
@@ -357,5 +425,67 @@
       Portafolio de Análisis de Datos e IA Aplicada al Deporte · Jaime Salado Muñoz
     </footer>
   </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".index-btn");
+      const cards = document.querySelectorAll(".card");
+      const closeButtons = document.querySelectorAll(".close-btn");
+      const emptyState = document.getElementById("empty-state");
+
+      function loadPdfIfNeeded(card) {
+        const embed = card.querySelector(".pdf-frame[data-src]");
+        if (embed && !embed.getAttribute("src")) {
+          embed.setAttribute("src", embed.getAttribute("data-src"));
+        }
+      }
+
+      function syncEmptyState() {
+        const anyOpen = Array.from(cards).some((c) => c.classList.contains("is-open"));
+        if (emptyState) {
+          emptyState.style.display = anyOpen ? "none" : "block";
+        }
+      }
+
+      function setCardState(targetId, shouldOpen, scrollIntoView) {
+        const card = document.getElementById(targetId);
+        const btn = document.querySelector('.index-btn[data-target="' + targetId + '"]');
+        if (!card || !btn) return;
+
+        card.classList.toggle("is-open", shouldOpen);
+        btn.setAttribute("aria-expanded", String(shouldOpen));
+
+        const stateLabel = btn.querySelector(".index-state");
+        if (stateLabel) {
+          stateLabel.textContent = shouldOpen ? "Cerrar" : "Abrir";
+        }
+
+        if (shouldOpen) {
+          loadPdfIfNeeded(card);
+          syncEmptyState();
+          if (scrollIntoView) {
+            card.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        } else {
+          syncEmptyState();
+        }
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", function () {
+          const targetId = btn.getAttribute("data-target");
+          const isOpen = btn.getAttribute("aria-expanded") === "true";
+          setCardState(targetId, !isOpen, !isOpen);
+        });
+      });
+
+      closeButtons.forEach((closeBtn) => {
+        closeBtn.addEventListener("click", function () {
+          const targetId = closeBtn.getAttribute("data-close");
+          setCardState(targetId, false, false);
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
