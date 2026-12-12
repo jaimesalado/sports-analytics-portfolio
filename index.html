@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jaime Salado | Portafolio de Análisis de Datos e IA Deportiva</title>
+  <title>Jaime Salado Muñoz | Data, IA &amp; Football Analytics</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -19,11 +19,11 @@
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       padding: 2rem 1rem 4rem;
     }
     .container {
-      max-width: 920px;
+      max-width: 940px;
       margin: 0 auto;
     }
     header {
@@ -32,6 +32,22 @@
       border-radius: 16px;
       padding: 2rem;
       margin-bottom: 2rem;
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 2px solid var(--accent);
+      flex-shrink: 0;
     }
     .badge {
       display: inline-block;
@@ -42,20 +58,51 @@
       border-radius: 999px;
       font-size: 0.85rem;
       font-weight: 600;
-      margin-bottom: 0.9rem;
+      margin-bottom: 0.65rem;
     }
     h1 {
-      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-size: clamp(1.75rem, 4vw, 2.4rem);
       line-height: 1.2;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.4rem;
     }
-    .subtitle {
-      color: var(--muted);
+    .headline {
+      color: var(--accent);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .bio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+    .bio-box {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+    }
+    .bio-box h2 {
       font-size: 1.05rem;
-      max-width: 720px;
+      color: var(--text);
+      margin-bottom: 0.5rem;
     }
-    h2 {
-      font-size: 1.35rem;
+    .bio-box p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .credentials {
+      margin-top: 1.1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .credentials strong {
+      color: var(--text);
+    }
+    h2.section-title {
+      font-size: 1.4rem;
       margin-bottom: 1rem;
       color: var(--text);
     }
@@ -74,6 +121,9 @@
       gap: 0.75rem;
       margin-bottom: 0.75rem;
     }
+    .card-header h3 {
+      font-size: 1.2rem;
+    }
     .tag {
       font-size: 0.8rem;
       background: rgba(34, 197, 94, 0.14);
@@ -84,7 +134,7 @@
     }
     .meta {
       color: var(--muted);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       margin-bottom: 1rem;
     }
     .highlights {
@@ -120,7 +170,7 @@
       border-radius: 12px;
       padding: 0.9rem 1rem;
     }
-    .use-box h3 {
+    .use-box h4 {
       font-size: 0.95rem;
       color: var(--accent);
       margin-bottom: 0.35rem;
@@ -129,23 +179,26 @@
       font-size: 0.88rem;
       color: var(--muted);
     }
-    .btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #082f49;
-      font-weight: 700;
-      text-decoration: none;
-      padding: 0.7rem 1.2rem;
-      border-radius: 10px;
-      transition: transform 0.15s ease, opacity 0.15s ease;
+    .pdf-viewer-wrap {
+      margin-top: 1.25rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #0f172a;
     }
-    .btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.95;
+    .pdf-frame {
+      display: block;
+      width: 100%;
+      height: 620px;
+      border: 0;
+    }
+    .inline-link {
+      color: var(--accent);
+      text-decoration: underline;
     }
     .note {
       margin-top: 0.85rem;
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       color: var(--muted);
     }
     footer {
@@ -159,16 +212,39 @@
 <body>
   <div class="container">
     <header>
-      <span class="badge">Sports Data &amp; IA Aplicada al Deporte</span>
-      <h1>Jaime Salado Muñoz</h1>
-      <p class="subtitle">
-        Analista de Datos formado en Big Data Deportivo e Inteligencia Artificial aplicada al deporte.
-        Enfoque orientado a scouting, rendimiento y apoyo a la toma de decisiones en clubes y proyectos deportivos.
+      <div class="hero-top">
+        <img class="avatar" src="./foto-perfil.jpg" alt="Foto de Jaime Salado Muñoz" />
+        <div>
+          <span class="badge">Data &amp; IA · Fútbol &amp; Scouting</span>
+          <h1>Jaime Salado Muñoz</h1>
+          <p class="headline">BI Engineering en Accenture · Entrenador UEFA B · Big Data &amp; IA Deportiva</p>
+        </div>
+      </div>
+
+      <div class="bio-grid">
+        <div class="bio-box">
+          <h2>Data &amp; BI Engineering</h2>
+          <p>
+            Formado en SMR, ASIR y Máster FP en Inteligencia Artificial y Big Data. Trabajo como BI Engineering Associate
+            en Accenture participando en proyectos para clientes como BBVA, AGBAR y GISS.
+          </p>
+        </div>
+        <div class="bio-box">
+          <h2>Fútbol desde dentro</h2>
+          <p>
+            He vivido el club desde encargo de material, delegado y segundo entrenador senior hasta dirigir cantera en el
+            Conil C.F. Conocer el campo y el vestuario guía cómo aplico los datos y la IA a la táctica y el scouting.
+          </p>
+        </div>
+      </div>
+
+      <p class="credentials">
+        <strong>Especialización deportiva:</strong> Máster en Big Data Deportivo y Máster en IA Aplicada al Deporte (Sports Data Campus) · IA aplicada al Análisis y Modelo de Juego (Athletic Club Football Center) · Scouting, Análisis Táctico y MBA en Football Management (AFEC &amp; BeMagistral) · Licencia UEFA B.
       </p>
     </header>
 
     <section>
-      <h2>Proyectos</h2>
+      <h2 class="section-title">Proyectos</h2>
 
       <article class="card">
         <div class="card-header">
@@ -193,23 +269,32 @@
 
         <div class="uses-grid">
           <div class="use-box">
-            <h3>Scouting y mercado</h3>
+            <h4>Scouting y mercado</h4>
             <p>Valorar rendimiento, eficiencia ofensiva y fiabilidad aérea al evaluar perfiles o refuerzos.</p>
           </div>
           <div class="use-box">
-            <h3>Cuerpo técnico</h3>
+            <h4>Cuerpo técnico</h4>
             <p>Preparar estrategias defensivas ante amenazas rivales y trabajar acciones a balón parado.</p>
           </div>
           <div class="use-box">
-            <h3>Medios y análisis</h3>
+            <h4>Medios y análisis</h4>
             <p>Contextualizar el rendimiento individual y de demarcaciones más allá del marcador.</p>
           </div>
         </div>
 
-        <a class="btn" href="./laliga-24-25-databricks.pdf" target="_blank" rel="noopener noreferrer">
-          Abrir informe en PDF
-        </a>
-        <p class="note">Nota: Este proyecto corresponde a un informe de visualización y lectura de datos en PDF (no incluye código).</p>
+        <div class="pdf-viewer-wrap">
+          <embed
+            class="pdf-frame"
+            src="./laliga-24-25-databricks.pdf#toolbar=1&amp;navpanes=0"
+            type="application/pdf"
+            title="Informe de visualización LaLiga 24/25 en Databricks"
+          />
+        </div>
+        <p class="note">
+          Si tu dispositivo o navegador no muestra el visor integrado, puedes
+          <a class="inline-link" href="./laliga-24-25-databricks.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>.
+          (Informe de visualización y lectura de datos; no incluye código).
+        </p>
       </article>
     </section>
 
