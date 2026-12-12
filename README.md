@@ -19,5 +19,4 @@ Analista de Datos formado en Big Data Deportivo e Inteligencia Artificial aplica
 ---
 
 ## Contacto
-* **LinkedIn:** [Pega aquí la URL de tu perfil de LinkedIn]
-* **Email:** [Tu correo de contacto]
+* **LinkedIn:** [www.linkedin.com/in/jaimesalado-m]
