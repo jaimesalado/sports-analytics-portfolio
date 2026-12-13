@@ -462,6 +462,21 @@
             </span>
           </button>
         </li>
+        <li>
+          <button
+            type="button"
+            class="index-btn"
+            data-target="proyecto-7"
+            aria-expanded="false"
+            aria-controls="proyecto-7"
+          >
+            <span>7. Red de Pases del FC Barcelona en la Final de Champions League 2009</span>
+            <span class="index-right">
+              <span class="index-meta">Python · StatsBomb · mplsoccer</span>
+              <span class="index-state">Abrir</span>
+            </span>
+          </button>
+        </li>
       </ul>
     </nav>
 
@@ -800,6 +815,69 @@
           Si tu dispositivo o navegador no muestra el visor integrado, puedes
           <a class="inline-link" href="./final-champions-2013-2014-python.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>.
           (Presentación/informe en PDF con visualizaciones generadas en Python sobre datos abiertos de StatsBomb).
+        </p>
+      </article>
+
+      <article id="proyecto-7" class="card">
+        <div class="card-header">
+          <h3>Red de Pases del FC Barcelona en la Final de Champions League 2009</h3>
+          <div class="card-actions">
+            <span class="tag">Notebook + PDF · Python</span>
+            <button type="button" class="close-btn" data-close="proyecto-7">Cerrar</button>
+          </div>
+        </div>
+        <p class="meta">
+          <strong>Herramientas:</strong> Python · pandas · numpy · matplotlib · mplsoccer &nbsp;|&nbsp;
+          <strong>Datos:</strong> StatsBomb Open Event Data · Final UCL 2009 (FC Barcelona)
+        </p>
+        <p>
+          Construcción y visualización de la red de pases completados (<em>pass network</em>) del FC Barcelona en la
+          final de la UEFA Champions League de 2009 para analizar la circulación asociativa y la ubicación media de los jugadores.
+        </p>
+
+        <ul class="highlights">
+          <li><strong>Filtrado y mapeo de jugadores:</strong> Selección de pases completados del equipo y cruce con alineaciones y dorsales para identificar emisor y receptor de cada envío.</li>
+          <li><strong>Posiciones medias y volumen:</strong> Cálculo de coordenadas medias de pase/recepción por futbolista, tamaño de nodo proporcional al volumen de pases completados y grosor/opacidad de conexiones según parejas frecuentes.</li>
+          <li><strong>Lectura táctica sobre el campo:</strong> Representación espacial sobre terreno StatsBomb para observar las principales líneas de pase y zonas de progresión del conjunto azulgrana.</li>
+        </ul>
+
+        <div class="uses-grid">
+          <div class="use-box">
+            <h4>Análisis táctico</h4>
+            <p>Identificar parejas de pase dominantes, alturas medias del bloque y vías de progresión del equipo.</p>
+          </div>
+          <div class="use-box">
+            <h4>Cuerpo técnico</h4>
+            <p>Detectar patrones de circulación y conexiones clave para plantear ajustes posicionales o de presión.</p>
+          </div>
+          <div class="use-box">
+            <h4>Comunicación visual</h4>
+            <p>Sintetizar decenas de pases del partido en una visualización limpia y fácil de interpretar.</p>
+          </div>
+        </div>
+
+        <div class="notebook-box">
+          <div>
+            <strong>Notebook de Jupyter (.ipynb)</strong>
+            <p>Revisa el código en Python, el procesamiento de datos y la generación de la red de pases.</p>
+          </div>
+          <a class="btn-link" href="./red_pases_barcelona_ucl_2009.ipynb" target="_blank" rel="noopener noreferrer">
+            Ver notebook (.ipynb)
+          </a>
+        </div>
+
+        <div class="pdf-viewer-wrap">
+          <embed
+            class="pdf-frame"
+            data-src="./red_pases_barcelona_ucl_2009.pdf#toolbar=1&amp;navpanes=0"
+            type="application/pdf"
+            title="Red de Pases del FC Barcelona en la Final de Champions League 2009"
+          />
+        </div>
+        <p class="note">
+          Si tu dispositivo o navegador no muestra el visor integrado, puedes
+          <a class="inline-link" href="./red_pases_barcelona_ucl_2009.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>
+          o revisar directamente el <a class="inline-link" href="./red_pases_barcelona_ucl_2009.ipynb" target="_blank" rel="noopener noreferrer">notebook (.ipynb)</a>.
         </p>
       </article>
     </section>
