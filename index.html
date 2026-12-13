@@ -485,7 +485,7 @@
       </div>
 
       <div class="filter-bar" role="group" aria-label="Filtrar proyectos por área">
-        <button type="button" class="filter-btn is-active" data-filter="all">Todos (10)</button>
+        <button type="button" class="filter-btn is-active" data-filter="all">Todos (11)</button>
         <button type="button" class="filter-btn" data-filter="python-ml">Python · ML · Streamlit</button>
         <button type="button" class="filter-btn" data-filter="bigdata-bd">Databricks · SQL · MongoDB</button>
         <button type="button" class="filter-btn" data-filter="tactica-scouting">Táctica · Scouting · BI</button>
@@ -587,6 +587,16 @@
             <span class="index-title">10. PFM: El Scouting de Qatar 2022 al Descubierto (BEPRO · Streamlit · ML)</span>
             <span class="index-right">
               <span class="index-meta">Python · Streamlit · KMeans</span>
+              <span class="index-state">Abrir</span>
+            </span>
+          </button>
+        </li>
+
+        <li class="index-item" data-category="python-ml tactica-scouting">
+          <button type="button" class="index-btn" data-target="proyecto-11" aria-expanded="false" aria-controls="proyecto-11">
+            <span class="index-title">11. Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)</span>
+            <span class="index-right">
+              <span class="index-meta">Python · Eventing · LaLiga</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
@@ -987,6 +997,45 @@
         <div class="pdf-viewer-wrap">
           <object class="pdf-object" data-src="./pfm_scouting_qatar_2022_bepro_streamlit_ml.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="PFM El Scouting de Qatar 2022 al Descubierto">
             <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./pfm_scouting_qatar_2022_bepro_streamlit_ml.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          </object>
+        </div>
+      </article>
+
+      <article id="proyecto-11" class="card">
+        <div class="card-header">
+          <h3>Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)</h3>
+          <div class="card-actions">
+            <span class="tag">Informe PDF · Python</span>
+            <button type="button" class="close-btn" data-close="proyecto-11">Cerrar</button>
+          </div>
+        </div>
+        <p class="meta">
+          <strong>Herramientas:</strong> Python · pandas · Visualización &nbsp;|&nbsp;
+          <strong>Datos:</strong> opta_eventing.xlsx (Sevilla FC · 10 partidos del 2024-01-08 al 2024-03-18) &nbsp;|&nbsp;
+          <strong>Competición:</strong> LaLiga 2023-2024
+        </p>
+        <p>
+          Exploración de datos de eventos y cálculo de resultados, goles y puntos del Sevilla FC a lo largo de 10 encuentros de LaLiga entre enero y marzo de 2024.
+        </p>
+        <ul class="highlights">
+          <li><strong>Filtrado y agregación por partido:</strong> Extracción de los registros del Sevilla FC como local o visitante y agrupación por fecha para calcular goles a favor, en contra, diferencia de goles y puntos.</li>
+          <li><strong>Balance del tramo analizado:</strong> 2 victorias (20,0 %), 3 empates (30,0 %) y 5 derrotas (50,0 %), sumando 9 puntos de 30 posibles.</li>
+          <li><strong>Registro goleador:</strong> 12 goles a favor y 19 goles en contra, con un balance de goles (<em>golaverage</em>) de -7 en los 10 partidos.</li>
+        </ul>
+        <div class="uses-grid">
+          <div class="use-box"><h4>Seguimiento de dinámica</h4><p>Medir la evolución de puntos y resultados en un tramo competitivo concreto.</p></div>
+          <div class="use-box"><h4>Balance ofensivo y defensivo</h4><p>Contrastar goles marcados, encajados y diferencia de goles por encuentro.</p></div>
+          <div class="use-box"><h4>Soporte al análisis</h4><p>Disponer de una tabla y gráficos base para contextualizar el rendimiento del equipo.</p></div>
+        </div>
+        <div class="action-bar">
+          <p><strong>Documento:</strong> Informe en PDF con el análisis y visualizaciones.</p>
+          <div class="btn-group">
+            <a class="btn-link" href="./analisis_sevilla_fc_laliga_2024.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+          </div>
+        </div>
+        <div class="pdf-viewer-wrap">
+          <object class="pdf-object" data-src="./analisis_sevilla_fc_laliga_2024.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)">
+            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./analisis_sevilla_fc_laliga_2024.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
