@@ -286,6 +286,35 @@
       height: 620px;
       border: 0;
     }
+    .notebook-box {
+      margin-top: 1.25rem;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .notebook-box p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .btn-link {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      font-size: 0.88rem;
+      text-decoration: none;
+      padding: 0.5rem 0.95rem;
+      border-radius: 8px;
+    }
+    .btn-link:hover {
+      opacity: 0.92;
+    }
     .inline-link {
       color: var(--accent);
       text-decoration: underline;
@@ -403,12 +432,27 @@
             </span>
           </button>
         </li>
+        <li>
+          <button
+            type="button"
+            class="index-btn"
+            data-target="proyecto-5"
+            aria-expanded="false"
+            aria-controls="proyecto-5"
+          >
+            <span>5. Análisis de Eventos y Mapas de Goles en LaLiga (2020-2021) con Python</span>
+            <span class="index-right">
+              <span class="index-meta">Python · Matplotlib</span>
+              <span class="index-state">Abrir</span>
+            </span>
+          </button>
+        </li>
       </ul>
     </nav>
 
     <section aria-label="Detalle de proyectos">
       <p id="empty-state" class="projects-empty">
-        Selecciona un proyecto en el índice superior para ver su resumen y el informe en PDF.
+        Selecciona un proyecto en el índice superior para ver su resumen y el informe o notebook.
       </p>
 
       <article id="proyecto-1" class="card">
@@ -624,6 +668,59 @@
           Si tu dispositivo o navegador no muestra el visor integrado, puedes
           <a class="inline-link" href="./practica-m3t2-mongodb-laliga-18-19.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>.
           (Memoria de práctica en PDF con consultas y resultados en MongoDB).
+        </p>
+      </article>
+
+      <article id="proyecto-5" class="card">
+        <div class="card-header">
+          <h3>Análisis de Eventos y Mapas de Goles en LaLiga (2020-2021) con Python</h3>
+          <div class="card-actions">
+            <span class="tag">Notebook · Python</span>
+            <button type="button" class="close-btn" data-close="proyecto-5">Cerrar</button>
+          </div>
+        </div>
+        <p class="meta">
+          <strong>Herramientas:</strong> Python · pandas · matplotlib · seaborn &nbsp;|&nbsp;
+          <strong>Dataset:</strong> eventos_2020_2021.csv (LaLiga, temporada 2020-2021) &nbsp;|&nbsp;
+          <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
+        </p>
+        <p>
+          Análisis exploratorio de eventos de partido y visualización espacial sobre el terreno de juego en Python,
+          combinando agregaciones estadísticas con mapas de coordenadas de gol.
+        </p>
+
+        <ul class="highlights">
+          <li><strong>Conteo de eventos y goles:</strong> Recuento por <code>type_id</code> (356.832 eventos de tipo 1 y 936 goles registrados con <code>type_id == 16</code>) y distribución del volumen de eventos entre los 20 equipos, encabezados por Barcelona (42.470) y Real Madrid (38.190).</li>
+          <li><strong>Posiciones y evolución temporal:</strong> Análisis de goles anotados según <code>real_position</code> y evolución mensual de los goles del Real Madrid ordenados de septiembre a mayo.</li>
+          <li><strong>Mapas de goles sobre el campo:</strong> Función personalizada <code>pintar_campo</code> con áreas, círculo central, puntos de penalti y porterías para comparar goles con <code>x &lt;= 83</code> de Benzema y Messi y localizar el gol desde <code>x &gt;= 50</code> de menor coordenada <code>x</code>: Jorge de Frutos en <code>(52.8, 4.3)</code>.</li>
+        </ul>
+
+        <div class="uses-grid">
+          <div class="use-box">
+            <h4>Análisis de finalización</h4>
+            <p>Ubicar zonas de remate, distancia o profundidad de gol y eficacia según demarcación.</p>
+          </div>
+          <div class="use-box">
+            <h4>Seguimiento de equipos</h4>
+            <p>Observar ritmos de producción goleadora a lo largo de la temporada y volumen de acciones por club.</p>
+          </div>
+          <div class="use-box">
+            <h4>Visualización táctica</h4>
+            <p>Representar coordenadas <code>(x, y)</code> sobre el campo para comunicar hallazgos de forma visual.</p>
+          </div>
+        </div>
+
+        <div class="notebook-box">
+          <div>
+            <strong>Notebook de Jupyter (.ipynb)</strong>
+            <p>Consulta el código en Python, los cálculos y los gráficos generados directamente en GitHub.</p>
+          </div>
+          <a class="btn-link" href="./practica-m4t1-python-laliga-20-21.ipynb" target="_blank" rel="noopener noreferrer">
+            Ver notebook (.ipynb)
+          </a>
+        </div>
+        <p class="note">
+          Asegúrate de subir el archivo <code>practica-m4t1-python-laliga-20-21.ipynb</code> con las celdas ejecutadas en la raíz del repositorio para que GitHub muestre sus gráficos.
         </p>
       </article>
     </section>
