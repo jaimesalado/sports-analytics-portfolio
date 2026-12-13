@@ -20,17 +20,18 @@ Portafolio de **Análisis de Datos e IA aplicada al deporte** (Fútbol, Scouting
 | 6 | Análisis Táctico Final Champions League 2013-2014 (Real Madrid 4-1 Atlético) | Python · StatsBomb · mplsoccer | StatsBomb Open Data · Final UCL 2013-2014 (Lisboa) | `final-champions-2013-2014-python.pdf` |
 | 7 | Red de Pases del FC Barcelona en la Final de Champions League 2009 | Python · StatsBomb · mplsoccer | StatsBomb Open Data · Final UCL 2009 (FC Barcelona) | `analisis_pases_barcelona_final_ucl_2009.ipynb` / `.pdf` |
 | 8 | Análisis de Scouting Málaga CF vs Real Betis (LaLiga 2015/2016 · 10 Jornadas) | Python · Power Query · Power BI · StatsBomb | StatsBomb Open Data · LaLiga 2015-2016 (10 partidos) | `Informe_Tactico_Malaga_Betis_LaLiga 2015-2016.pdf` |
+| 9 | Informe Táctico Sevilla FC (LaLiga 2015-2016 · Unai Emery) | Análisis Táctico · Datos y Video | Sevilla FC · LaLiga 2015-2016 (Jornada 29 · 48 pts) | `informe_sevilla_fc_laliga_2015_2016.pdf` |
 
 ### Detalle de los proyectos más recientes
 
-- **5 · Python · LaLiga 2020-2021:** Recuento por `type_id` (356.832 eventos de tipo `1` y 936 goles con `type_id == 16`), volumen de eventos por equipo (encabezados por Barcelona con 42.470 y Real Madrid con 38.190), goles por `real_position`, evolución mensual de goles del Real Madrid (septiembre a mayo) y mapas en el campo con `pintar_campo` (Benzema y Messi con `x <= 83` y gol desde `x >= 50` de menor `x`: Jorge de Frutos en `(52.8, 4.3)`).
-- **6 · Python · Final Champions League 2013-2014:** Análisis táctico sobre *event data* abierto de StatsBomb (JSON) con `pandas`, `numpy`, `matplotlib`, `seaborn` y `mplsoccer`, incluyendo mapas y barras de tiros de Real Madrid (4 goles, 4 tiros a portería, 11 fallados) y Atlético de Madrid (1 gol, 4 salvados, 8 fallados), redes de pases y mapas zonales de recuperaciones de balón.
 - **7 · Python · Final Champions League 2009:** Construcción y visualización de la red de pases completados (*pass network*) del FC Barcelona en la final de 2009 con `pandas`, `numpy`, `matplotlib` y `mplsoccer`, calculando posiciones medias de los jugadores, volumen de pases por nodo y conexiones entre parejas sobre el campo.
 - **8 · Python & Power BI · Málaga CF vs Real Betis (2015/2016):** Informe táctico tras 10 jornadas sobre StatsBomb Open Data con extracción en Python, transformación en Power Query y dashboard interactivo en Power BI: Real Betis con 12 puntos (40,0 %), 10 goles a favor y 16 recibidos, Rubén Castro con 6 goles frente a 2,73 xG, pérdidas en iniciación del Betis (Westermann 9, Vargas 8, Bruno 7, Piccini 6) y pérdidas propias del Málaga en laterales (Rosales 14, Boka 10, Angeleri 8, Weligton 7) para definir el plan de partido.
+- **9 · Táctica & Datos · Sevilla FC (LaLiga 2015-2016):** Informe del Sevilla FC de Unai Emery (5.º en jornada 29 con 48 puntos, 43 GF y 31 GC) en estructura 1-4-2-3-1, abarcando métricas de recuperaciones, pases, tiros y mapas en el campo, roles clave (Sergio Rico, Banega, N'Zonzi, Carriço, Rami, Trémoulinas, Gameiro, Llorente), fases del juego, transiciones y ABP ofensivas/defensivas.
 
 ## Estructura del repositorio
 
 - `index.html`: Portafolio web interactivo con índice desplegable y visores de proyectos.
+- `informe_sevilla_fc_laliga_2015_2016.pdf`: Informe táctico del Sevilla FC (LaLiga 2015-2016).
 - `Informe_Tactico_Malaga_Betis_LaLiga 2015-2016.pdf`: Informe táctico de scouting Málaga CF vs Real Betis (LaLiga 2015/2016).
 - `analisis_pases_barcelona_final_ucl_2009.ipynb` y `analisis_pases_barcelona_final_ucl_2009.pdf`: Notebook y memoria/informe de la red de pases del FC Barcelona en la Final de Champions League 2009.
 - `final-champions-2013-2014-python.pdf`: Análisis táctico y visualizaciones de la Final de Champions League 2013-2014.
