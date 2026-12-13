@@ -447,6 +447,21 @@
             </span>
           </button>
         </li>
+        <li>
+          <button
+            type="button"
+            class="index-btn"
+            data-target="proyecto-6"
+            aria-expanded="false"
+            aria-controls="proyecto-6"
+          >
+            <span>6. Análisis Táctico Final Champions League 2013-2014 (Real Madrid 4-1 Atlético)</span>
+            <span class="index-right">
+              <span class="index-meta">Python · StatsBomb</span>
+              <span class="index-state">Abrir</span>
+            </span>
+          </button>
+        </li>
       </ul>
     </nav>
 
@@ -732,6 +747,59 @@
           Si tu dispositivo o navegador no muestra el visor integrado, puedes
           <a class="inline-link" href="./practica-m4t1-python-laliga-20-21.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>
           o revisar directamente el <a class="inline-link" href="./practica-m4t1-python-laliga-20-21.ipynb" target="_blank" rel="noopener noreferrer">notebook (.ipynb)</a>.
+        </p>
+      </article>
+
+      <article id="proyecto-6" class="card">
+        <div class="card-header">
+          <h3>Análisis Táctico Final Champions League 2013-2014 (Real Madrid 4-1 Atlético)</h3>
+          <div class="card-actions">
+            <span class="tag">Informe en PDF · Python</span>
+            <button type="button" class="close-btn" data-close="proyecto-6">Cerrar</button>
+          </div>
+        </div>
+        <p class="meta">
+          <strong>Herramientas:</strong> Python · pandas · numpy · matplotlib · seaborn · mplsoccer &nbsp;|&nbsp;
+          <strong>Datos:</strong> StatsBomb Open Event Data (JSON) · Final UCL 2013-2014 (24/05/2014, Lisboa)
+        </p>
+        <p>
+          Análisis táctico y de <em>event data</em> del derbi de Lisboa (Real Madrid 4-1 Atlético de Madrid) para
+          evaluar eficacia defensiva, estructura de pase y peligrosidad ofensiva de dos modelos contrapuestos.
+        </p>
+
+        <ul class="highlights">
+          <li><strong>Volumen y eficacia de tiros:</strong> Mapas y barras de disparos de ambos equipos —Real Madrid (4 goles, 4 tiros a portería, 11 tiros fallados) y Atlético de Madrid (1 gol, 4 tiros salvados, 8 tiros fallados)— para contrastar volumen de remate y zonas de finalización.</li>
+          <li><strong>Redes de pases y flujo de juego:</strong> Visualización de estructuras asociativas y nodos de conexión de Real Madrid y Atlético de Madrid sobre el terreno de juego.</li>
+          <li><strong>Recuperaciones por zonas y contexto táctico:</strong> Mapas zonales de recuperaciones de balón para valorar la contención del bloque atlético y la presión rival, enmarcados en la cronología clave del partido (Godín 36', Ramos 93' y prórroga hasta el 4-1).</li>
+        </ul>
+
+        <div class="uses-grid">
+          <div class="use-box">
+            <h4>Análisis de partido</h4>
+            <p>Contrastar la lectura narrativa de una final con métricas de tiros, pases y recuperaciones zonales.</p>
+          </div>
+          <div class="use-box">
+            <h4>Cuerpo técnico</h4>
+            <p>Evaluar cómo responden la red de pases y la densidad defensiva ante escenarios de fatiga o prórroga.</p>
+          </div>
+          <div class="use-box">
+            <h4>Scouting y comunicación</h4>
+            <p>Comunicar conceptos tácticos de forma visual combinando datos abiertos de evento y contexto de juego.</p>
+          </div>
+        </div>
+
+        <div class="pdf-viewer-wrap">
+          <embed
+            class="pdf-frame"
+            data-src="./final-champions-2013-2014-python.pdf#toolbar=1&amp;navpanes=0"
+            type="application/pdf"
+            title="Análisis Final Champions League 2013-2014 Real Madrid vs Atlético de Madrid"
+          />
+        </div>
+        <p class="note">
+          Si tu dispositivo o navegador no muestra el visor integrado, puedes
+          <a class="inline-link" href="./final-champions-2013-2014-python.pdf" target="_blank" rel="noopener noreferrer">abrir el PDF aquí</a>.
+          (Presentación/informe en PDF con visualizaciones generadas en Python sobre datos abiertos de StatsBomb).
         </p>
       </article>
     </section>
