@@ -24,12 +24,6 @@ Portafolio de **Análisis de Datos e IA aplicada al deporte** (Fútbol, Scouting
 | 10 | PFM: El Scouting de Qatar 2022 al Descubierto (BEPRO · Streamlit · ML) | Python · Streamlit · scikit-learn · mplsoccer · plotly | BEPRO Qatar 2022 (64 partidos, 842 jugadores) + Kaggle 5 Ligas 22/23 | `pfm_scouting_qatar_2022_bepro_streamlit_ml.pdf` |
 | 11 | Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024) | Python · pandas · Visualización | `opta_eventing.xlsx` (Sevilla FC · 10 partidos, 2024-01-08 a 2024-03-18) | `analisis_sevilla_fc_laliga_2024.pdf` |
 
-### Detalle de los proyectos más recientes
-
-- **8 · Python & Power BI · Málaga CF vs Real Betis (2015/2016):** Informe táctico tras 10 jornadas sobre StatsBomb Open Data con extracción en Python, transformación en Power Query y dashboard interactivo en Power BI: Real Betis con 12 puntos (40,0 %), 10 goles a favor y 16 recibidos, Rubén Castro con 6 goles frente a 2,73 xG, pérdidas en iniciación del Betis (Westermann 9, Vargas 8, Bruno 7, Piccini 6) y pérdidas propias del Málaga en laterales (Rosales 14, Boka 10, Angeleri 8, Weligton 7) para definir el plan de partido.
-- **9 · Táctica & Datos · Sevilla FC (LaLiga 2015-2016):** Informe del Sevilla FC de Unai Emery (5.º en jornada 29 con 48 puntos, 43 GF y 31 GC) en estructura 1-4-2-3-1, abarcando métricas de recuperaciones, pases, tiros y mapas en el campo, roles clave (Sergio Rico, Banega, N'Zonzi, Carriço, Rami, Trémoulinas, Gameiro, Llorente), fases del juego, transiciones y ABP ofensivas/defensivas.
-- **10 · PFM · El Scouting de Qatar 2022 al Descubierto:** Aplicación interactiva en Streamlit sobre datos BEPRO de Qatar 2022 (limpieza dinámica, normalización espacial a 120×80 yardas y segmentación por periodo) dividida en 6 áreas (*General*, *Equipos*, *Comparativa Selecciones*, *Jugadores*, *Comparativa Jugadores* y *Scouting*), con rating por Z-Score normalizado por 90 minutos y demarcación, y buscador de clones mediante *KMeans* sobre las 5 grandes ligas 2022/2023.
-- **11 · Python & Eventing · Sevilla FC en LaLiga (Ene – Mar 2024):** Análisis de eventos y cálculo de resultados, goles y puntos del Sevilla FC en 10 partidos de LaLiga entre el 8 de enero y el 18 de marzo de 2024 (`opta_eventing.xlsx`), con balance de 2 victorias (20,0 %), 3 empates (30,0 %) y 5 derrotas (50,0 %), 9 puntos de 30 posibles y 12 goles a favor por 19 en contra (`golaverage` de -7).
 
 ## Estructura del repositorio
 
