@@ -167,18 +167,25 @@
       font-size: 0.85rem;
       color: var(--muted);
     }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 0.45rem;
-      margin-bottom: 1rem;
     }
     .filter-btn {
       background: rgba(15, 23, 42, 0.65);
       border: 1px solid var(--border);
       color: var(--muted);
       border-radius: 999px;
-      padding: 0.32rem 0.8rem;
+      padding: 0.34rem 0.85rem;
       font-size: 0.82rem;
       font-weight: 600;
       font-family: inherit;
@@ -192,6 +199,20 @@
     .filter-btn.is-active {
       background: var(--accent);
       color: #0f172a;
+      border-color: var(--accent);
+    }
+    .origin-select {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 0.38rem 0.75rem;
+      font-size: 0.84rem;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .origin-select:focus {
+      outline: none;
       border-color: var(--accent);
     }
     .index-list {
@@ -209,7 +230,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 0.6rem;
-      padding: 0.75rem 1rem;
+      padding: 0.78rem 1rem;
       border-radius: 10px;
       background: rgba(15, 23, 42, 0.62);
       border: 1px solid var(--border);
@@ -227,11 +248,21 @@
     }
     .index-title {
       flex: 1 1 360px;
+      font-weight: 500;
     }
     .index-right {
       display: flex;
       align-items: center;
-      gap: 0.65rem;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+    .origin-chip {
+      font-size: 0.74rem;
+      padding: 0.14rem 0.5rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      background: rgba(30, 41, 59, 0.8);
     }
     .index-meta {
       font-size: 0.8rem;
@@ -481,121 +512,143 @@
     <nav class="index-box" aria-label="Índice y filtros de proyectos">
       <div class="index-header">
         <h2>Índice de proyectos</h2>
-        <span class="index-hint">Filtra por área o pulsa un proyecto para abrirlo</span>
+        <span class="index-hint" id="results-count">Mostrando todos (11)</span>
       </div>
 
-      <div class="filter-bar" role="group" aria-label="Filtrar proyectos por área">
-        <button type="button" class="filter-btn is-active" data-filter="all">Todos (11)</button>
-        <button type="button" class="filter-btn" data-filter="python-ml">Python · ML · Streamlit</button>
-        <button type="button" class="filter-btn" data-filter="bigdata-bd">Databricks · SQL · MongoDB</button>
-        <button type="button" class="filter-btn" data-filter="tactica-scouting">Táctica · Scouting · BI</button>
+      <div class="controls-row">
+        <div class="filter-bar" role="group" aria-label="Filtrar proyectos por área">
+          <button type="button" class="filter-btn is-active" data-area="all">Todos</button>
+          <button type="button" class="filter-btn" data-area="data-eng">Data Engineering</button>
+          <button type="button" class="filter-btn" data-area="tactica">Táctica</button>
+          <button type="button" class="filter-btn" data-area="scouting">Scouting</button>
+          <button type="button" class="filter-btn" data-area="apps-ml">Apps &amp; ML</button>
+        </div>
+
+        <select id="origin-filter" class="origin-select" aria-label="Filtrar por origen">
+          <option value="all">Origen: Todos</option>
+          <option value="sdc">Sports Data Campus</option>
+          <option value="afecfa">AFECFA</option>
+          <option value="personal">Proyecto propio</option>
+          <option value="otros">Open Data / Otros</option>
+        </select>
       </div>
 
       <ul class="index-list">
-        <li class="index-item" data-category="bigdata-bd tactica-scouting">
+        <li class="index-item" data-area="data-eng scouting" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-1" aria-expanded="false" aria-controls="proyecto-1">
-            <span class="index-title">1. Radiografía ofensiva y juego aéreo en LaLiga 24/25</span>
+            <span class="index-title">Radiografía ofensiva y juego aéreo en LaLiga 24/25</span>
             <span class="index-right">
+              <span class="origin-chip">SDC</span>
               <span class="index-meta">Databricks · Visualización</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="bigdata-bd">
+        <li class="index-item" data-area="data-eng" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-2" aria-expanded="false" aria-controls="proyecto-2">
-            <span class="index-title">2. Análisis de Datos LaLiga 2024-2025 con PySpark en Databricks</span>
+            <span class="index-title">Análisis de Datos LaLiga 2024-2025 con PySpark en Databricks</span>
             <span class="index-right">
+              <span class="origin-chip">SDC</span>
               <span class="index-meta">PySpark · Databricks</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="bigdata-bd">
+        <li class="index-item" data-area="data-eng" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-3" aria-expanded="false" aria-controls="proyecto-3">
-            <span class="index-title">3. Consultas SQL sobre Datos de Fútbol con MySQL (LaLiga 17/18)</span>
+            <span class="index-title">Consultas SQL sobre Datos de Fútbol con MySQL (LaLiga 17/18)</span>
             <span class="index-right">
+              <span class="origin-chip">SDC</span>
               <span class="index-meta">SQL · MySQL</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="bigdata-bd">
+        <li class="index-item" data-area="data-eng" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-4" aria-expanded="false" aria-controls="proyecto-4">
-            <span class="index-title">4. Consultas sobre Datos de Fútbol con MongoDB (LaLiga 18/19)</span>
+            <span class="index-title">Consultas sobre Datos de Fútbol con MongoDB (LaLiga 18/19)</span>
             <span class="index-right">
+              <span class="origin-chip">SDC</span>
               <span class="index-meta">NoSQL · MongoDB</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="python-ml">
+        <li class="index-item" data-area="apps-ml tactica" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-5" aria-expanded="false" aria-controls="proyecto-5">
-            <span class="index-title">5. Análisis de Eventos y Mapas de Goles en LaLiga (2020-2021) con Python</span>
+            <span class="index-title">Análisis de Eventos y Mapas de Goles en LaLiga (2020-2021) con Python</span>
             <span class="index-right">
+              <span class="origin-chip">SDC</span>
               <span class="index-meta">Python · Matplotlib</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="python-ml tactica-scouting">
+        <li class="index-item" data-area="apps-ml tactica scouting" data-origin="otros">
           <button type="button" class="index-btn" data-target="proyecto-6" aria-expanded="false" aria-controls="proyecto-6">
-            <span class="index-title">6. Análisis Táctico Final Champions League 2013-2014 (Real Madrid 4-1 Atlético)</span>
+            <span class="index-title">Análisis Táctico Final Champions League 2013-2014 (Real Madrid 4-1 Atlético)</span>
             <span class="index-right">
+              <span class="origin-chip">Open Data</span>
               <span class="index-meta">Python · StatsBomb</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="python-ml tactica-scouting">
+        <li class="index-item" data-area="apps-ml tactica scouting" data-origin="otros">
           <button type="button" class="index-btn" data-target="proyecto-7" aria-expanded="false" aria-controls="proyecto-7">
-            <span class="index-title">7. Red de Pases del FC Barcelona en la Final de Champions League 2009</span>
+            <span class="index-title">Red de Pases del FC Barcelona en la Final de Champions League 2009</span>
             <span class="index-right">
+              <span class="origin-chip">Open Data</span>
               <span class="index-meta">Python · StatsBomb · mplsoccer</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="tactica-scouting">
+        <li class="index-item" data-area="tactica scouting" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-8" aria-expanded="false" aria-controls="proyecto-8">
-            <span class="index-title">8. Análisis de Scouting Málaga CF vs Real Betis (LaLiga 2015/2016 · 10 Jornadas)</span>
+            <span class="index-title">Análisis de Scouting Málaga CF vs Real Betis (LaLiga 2015/2016 · 10 Jornadas)</span>
             <span class="index-right">
+              <span class="origin-chip">SDC</span>
               <span class="index-meta">Python · Power BI · StatsBomb</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="tactica-scouting">
+        <li class="index-item" data-area="tactica scouting" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-9" aria-expanded="false" aria-controls="proyecto-9">
-            <span class="index-title">9. Informe Táctico Sevilla FC (LaLiga 2015-2016 · Unai Emery)</span>
+            <span class="index-title">Informe Táctico Sevilla FC (LaLiga 2015-2016 · Unai Emery)</span>
             <span class="index-right">
+              <span class="origin-chip">SDC</span>
               <span class="index-meta">Análisis Táctico · Video · Datos</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="python-ml tactica-scouting">
+        <li class="index-item" data-area="apps-ml tactica scouting" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-10" aria-expanded="false" aria-controls="proyecto-10">
-            <span class="index-title">10. PFM: El Scouting de Qatar 2022 al Descubierto (BEPRO · Streamlit · ML)</span>
+            <span class="index-title">PFM: El Scouting de Qatar 2022 al Descubierto (BEPRO · Streamlit · ML)</span>
             <span class="index-right">
+              <span class="origin-chip">SDC</span>
               <span class="index-meta">Python · Streamlit · KMeans</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-category="python-ml tactica-scouting">
+        <li class="index-item" data-area="apps-ml tactica scouting" data-origin="otros">
           <button type="button" class="index-btn" data-target="proyecto-11" aria-expanded="false" aria-controls="proyecto-11">
-            <span class="index-title">11. Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)</span>
+            <span class="index-title">Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)</span>
             <span class="index-right">
+              <span class="origin-chip">Eventing</span>
               <span class="index-meta">Python · Eventing · LaLiga</span>
               <span class="index-state">Abrir</span>
             </span>
@@ -609,6 +662,7 @@
         Selecciona un proyecto en el índice superior para ver su resumen, accesos y visor.
       </p>
 
+      <!-- Tarjetas 1 a 11 intactas -->
       <article id="proyecto-1" class="card">
         <div class="card-header">
           <h3>Radiografía ofensiva y juego aéreo en LaLiga 24/25</h3>
@@ -622,10 +676,7 @@
           <strong>Dataset:</strong> laliga202425.csv (1ª División, 2024-2025) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>
-          Exploración y visualización de métricas clave de la temporada para traducir datos estadísticos en lecturas
-          útiles para el análisis de jugadores y planteamientos tácticos.
-        </p>
+        <p>Exploración y visualización de métricas clave de la temporada para traducir datos estadísticos en lecturas útiles para el análisis de jugadores y planteamientos tácticos.</p>
         <ul class="highlights">
           <li><strong>Producción goleadora y reparto por posición:</strong> 57,6 % delanteros, 30,5 % centrocampistas y 11,9 % defensas, con Kylian Mbappé liderando la tabla anotadora (31 goles).</li>
           <li><strong>Dominio aéreo en defensa:</strong> Ranking de defensas con más duelos aéreos ganados, encabezado por Antonio Raíllo (132).</li>
@@ -662,10 +713,7 @@
           <strong>Dataset:</strong> laliga202425.csv (617 jugadores · 83 columnas) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>
-          Resolución de 10 ejercicios progresivos sobre el dataset de estadísticas de LaLiga 2024-2025 aplicando
-          transformaciones y agregaciones del API de DataFrames de Spark.
-        </p>
+        <p>Resolución de 10 ejercicios progresivos sobre el dataset de estadísticas de LaLiga 2024-2025 aplicando transformaciones y agregaciones del API de DataFrames de Spark.</p>
         <ul class="highlights">
           <li><strong>Exploración y agregaciones por equipo:</strong> Esquema, estadísticos descriptivos, goles por equipo y pases exitosos en campo contrario (Barcelona 12.945 y Real Madrid 11.735).</li>
           <li><strong>Filtrado multicondición y columnas calculadas:</strong> Defensas con &gt;2.500 minutos y ≥4 goles (Cabrera, Mingueza y Vivian), éxito en duelos aéreos y goles + asistencias (Mbappé 34).</li>
@@ -702,9 +750,7 @@
           <strong>Tabla:</strong> mod3_football_data (LaLiga SP1, 2017-2018 · 380 partidos) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>
-          Resolución de 6 consultas SQL progresivas sobre resultados partido a partido de la temporada 2017-2018.
-        </p>
+        <p>Resolución de 6 consultas SQL progresivas sobre resultados partido a partido de la temporada 2017-2018.</p>
         <ul class="highlights">
           <li><strong>Esquema y volumen:</strong> Revisión de campos y claves con <code>DESCRIBE</code> / <code>SHOW COLUMNS</code> y recuento de los 380 partidos con <code>COUNT(*)</code>.</li>
           <li><strong>Agregaciones y ordenación:</strong> Últimos 5 partidos ordenados por fecha y goles del Betis como local (35) con <code>SUM()</code> y <code>WHERE</code>.</li>
@@ -741,9 +787,7 @@
           <strong>Colección:</strong> temporada1819 (LaLiga SP1, 2018-2019 · 380 documentos) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>
-          Resolución de 4 consultas sobre documentos JSON de LaLiga 2018-2019 usando recuentos, proyecciones y operadores de comparación.
-        </p>
+        <p>Resolución de 4 consultas sobre documentos JSON de LaLiga 2018-2019 usando recuentos, proyecciones y operadores de comparación.</p>
         <ul class="highlights">
           <li><strong>Recuento de documentos:</strong> Total de 380 partidos con <code>countDocuments({})</code> y 19 partidos en casa del Betis con <code>"HomeTeam": "Betis"</code>.</li>
           <li><strong>Filtro y proyección:</strong> Fecha del Valladolid–Barcelona (<code>25/08/2018</code>) proyectando solo <code>Date</code> y ocultando <code>_id</code>.</li>
@@ -780,9 +824,7 @@
           <strong>Dataset:</strong> eventos_2020_2021.csv (LaLiga, 2020-2021) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>
-          Análisis exploratorio de eventos de partido y visualización espacial sobre el campo en Python con mapas de coordenadas de gol.
-        </p>
+        <p>Análisis exploratorio de eventos de partido y visualización espacial sobre el campo en Python con mapas de coordenadas de gol.</p>
         <ul class="highlights">
           <li><strong>Eventos y goles:</strong> 356.832 eventos de tipo 1, 936 goles (<code>type_id == 16</code>) y volumen por club encabezado por Barcelona (42.470) y Real Madrid (38.190).</li>
           <li><strong>Posiciones y evolución:</strong> Goles según <code>real_position</code> y evolución mensual de los goles del Real Madrid de septiembre a mayo.</li>
@@ -819,9 +861,7 @@
           <strong>Herramientas:</strong> Python · pandas · numpy · matplotlib · seaborn · mplsoccer &nbsp;|&nbsp;
           <strong>Datos:</strong> StatsBomb Open Event Data · Final UCL 2013-2014 (Lisboa)
         </p>
-        <p>
-          Análisis táctico y de <em>event data</em> del Real Madrid 4-1 Atlético de Madrid para evaluar eficacia defensiva, estructura de pase y peligrosidad ofensiva.
-        </p>
+        <p>Análisis táctico y de <em>event data</em> del Real Madrid 4-1 Atlético de Madrid para evaluar eficacia defensiva, estructura de pase y peligrosidad ofensiva.</p>
         <ul class="highlights">
           <li><strong>Tiros y eficacia:</strong> Mapas y barras de remates para contrastar volumen, acierto y zonas de finalización de ambos finalistas.</li>
           <li><strong>Redes de pases:</strong> Estructuras asociativas y nodos de conexión sobre el campo de Real Madrid y Atlético.</li>
@@ -857,9 +897,7 @@
           <strong>Herramientas:</strong> Python · pandas · numpy · matplotlib · mplsoccer &nbsp;|&nbsp;
           <strong>Datos:</strong> StatsBomb Open Event Data · Final UCL 2009 (FC Barcelona)
         </p>
-        <p>
-          Construcción y visualización de la red de pases completados (<em>pass network</em>) del FC Barcelona en la final de la Champions League de 2009.
-        </p>
+        <p>Construcción y visualización de la red de pases completados (<em>pass network</em>) del FC Barcelona en la final de la Champions League de 2009.</p>
         <ul class="highlights">
           <li><strong>Mapeo de jugadores:</strong> Selección de pases completados y cruce con alineaciones y dorsales para identificar emisor y receptor.</li>
           <li><strong>Posiciones medias y peso:</strong> Coordenadas medias por futbolista, tamaño de nodo proporcional al volumen y grosor según parejas frecuentes.</li>
@@ -897,9 +935,7 @@
           <strong>Datos:</strong> StatsBomb Open Data · LaLiga 2015-2016 (10 jornadas) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus / UCAM)
         </p>
-        <p>
-          Informe táctico del rival en el rol de analista del Málaga CF para preparar el duelo ante el Real Betis tras las 10 primeras jornadas.
-        </p>
+        <p>Informe táctico del rival en el rol de analista del Málaga CF para preparar el duelo ante el Real Betis tras las 10 primeras jornadas.</p>
         <ul class="highlights">
           <li><strong>Radiografía del Betis:</strong> 12 puntos (40,0 %), 10 goles a favor y 16 en contra, con el juego posicional como origen principal de peligro.</li>
           <li><strong>Rubén Castro:</strong> 6 goles frente a 2,73 xG, exigiendo ayudas defensivas y marcaje estrecho.</li>
@@ -936,9 +972,7 @@
           <strong>Contexto:</strong> Sevilla FC · Temporada 2015-2016 (Jornada 29 · 48 pts, 5.ª posición) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>
-          Estudio táctico del Sevilla FC de Unai Emery en LaLiga 2015-2016 (con referencia a Eibar, Getafe y Villarreal), cubriendo sistema 1-4-2-3-1, dashboard estadístico, roles individuales, fases, transiciones y ABP.
-        </p>
+        <p>Estudio táctico del Sevilla FC de Unai Emery en LaLiga 2015-2016 (con referencia a Eibar, Getafe y Villarreal), cubriendo sistema 1-4-2-3-1, dashboard estadístico, roles individuales, fases, transiciones y ABP.</p>
         <ul class="highlights">
           <li><strong>Situación y estructura:</strong> 5.º en jornada 29 con 48 puntos (13V, 9E, 7D; 43 GF, 31 GC; +12 DG) y base en 1-4-2-3-1 con Sergio Rico, Banega, N'Zonzi, Carriço, Rami, Trémoulinas, Gameiro y Llorente.</li>
           <li><strong>Métricas y roles:</strong> Recuperaciones, pases completados y claves, tiros y mapas en el campo, destacando a Banega (organizador), N'Zonzi (ancla y juego aéreo) y Trémoulinas (amplitud y centros).</li>
@@ -975,9 +1009,7 @@
           <strong>Datos:</strong> BEPRO Qatar 2022 (32 selecciones, 64 partidos, 842 jugadores) + Kaggle 5 grandes ligas 2022/2023 &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus / UCAM · Julio 2026)
         </p>
-        <p>
-          Plataforma interactiva de scouting y análisis táctico en Streamlit sobre datos BEPRO de Qatar 2022, con limpieza dinámica, normalización a 120×80 yardas, valoración por Z-Score y buscador de clones con Machine Learning.
-        </p>
+        <p>Plataforma interactiva de scouting y análisis táctico en Streamlit sobre datos BEPRO de Qatar 2022, con limpieza dinámica, normalización a 120×80 yardas, valoración por Z-Score y buscador de clones con Machine Learning.</p>
         <ul class="highlights">
           <li><strong>Pipeline y 6 módulos:</strong> Limpieza dinámica, segmentación por periodo (1T, 2T, prórroga) y cálculo de distancias en <em>General</em>, <em>Equipos</em>, <em>Comparativa Selecciones</em>, <em>Jugadores</em>, <em>Comparativa Jugadores</em> y <em>Scouting</em>.</li>
           <li><strong>Análisis colectivo e individual:</strong> KPIs globales, informes por grupo, eficacia de tiro/pase, formaciones en vivo, redes de pase, eficiencia distributiva, xG, bloque defensivo y mapas de jugador.</li>
@@ -1014,9 +1046,7 @@
           <strong>Datos:</strong> opta_eventing.xlsx (Sevilla FC · 10 partidos del 2024-01-08 al 2024-03-18) &nbsp;|&nbsp;
           <strong>Competición:</strong> LaLiga 2023-2024
         </p>
-        <p>
-          Exploración de datos de eventos y cálculo de resultados, goles y puntos del Sevilla FC a lo largo de 10 encuentros de LaLiga entre enero y marzo de 2024.
-        </p>
+        <p>Exploración de datos de eventos y cálculo de resultados, goles y puntos del Sevilla FC a lo largo de 10 encuentros de LaLiga entre enero y marzo de 2024.</p>
         <ul class="highlights">
           <li><strong>Filtrado y agregación por partido:</strong> Extracción de los registros del Sevilla FC como local o visitante y agrupación por fecha para calcular goles a favor, en contra, diferencia de goles y puntos.</li>
           <li><strong>Balance del tramo analizado:</strong> 2 victorias (20,0 %), 3 empates (30,0 %) y 5 derrotas (50,0 %), sumando 9 puntos de 30 posibles.</li>
@@ -1048,12 +1078,35 @@
 
   <script>
     (function () {
-      const filterButtons = document.querySelectorAll(".filter-btn");
+      const areaButtons = document.querySelectorAll(".filter-btn[data-area]");
+      const originSelect = document.getElementById("origin-filter");
       const indexItems = document.querySelectorAll(".index-item");
+      const countEl = document.getElementById("results-count");
       const buttons = document.querySelectorAll(".index-btn");
       const cards = document.querySelectorAll(".card");
       const closeButtons = document.querySelectorAll(".close-btn");
       const emptyState = document.getElementById("empty-state");
+
+      let currentArea = "all";
+      let currentOrigin = "all";
+
+      function applyFilters() {
+        let visible = 0;
+        indexItems.forEach((item) => {
+          const areas = (item.getAttribute("data-area") || "").split(/\s+/);
+          const origin = item.getAttribute("data-origin") || "";
+          const matchArea = currentArea === "all" || areas.includes(currentArea);
+          const matchOrigin = currentOrigin === "all" || origin === currentOrigin;
+          const show = matchArea && matchOrigin;
+          item.classList.toggle("is-hidden", !show);
+          if (show) visible++;
+        });
+        if (countEl) {
+          countEl.textContent = visible === indexItems.length
+            ? "Mostrando todos (" + visible + ")"
+            : "Mostrando " + visible + " de " + indexItems.length;
+        }
+      }
 
       function loadPdfIfNeeded(card) {
         const obj = card.querySelector("object.pdf-object[data-src]");
@@ -1093,18 +1146,20 @@
         }
       }
 
-      filterButtons.forEach((fBtn) => {
-        fBtn.addEventListener("click", function () {
-          const selected = fBtn.getAttribute("data-filter");
-          filterButtons.forEach((b) => b.classList.toggle("is-active", b === fBtn));
-
-          indexItems.forEach((item) => {
-            const cats = (item.getAttribute("data-category") || "").split(/\s+/);
-            const matches = selected === "all" || cats.includes(selected);
-            item.classList.toggle("is-hidden", !matches);
-          });
+      areaButtons.forEach((btn) => {
+        btn.addEventListener("click", function () {
+          currentArea = btn.getAttribute("data-area") || "all";
+          areaButtons.forEach((b) => b.classList.toggle("is-active", b === btn));
+          applyFilters();
         });
       });
+
+      if (originSelect) {
+        originSelect.addEventListener("change", function (e) {
+          currentOrigin = e.target.value;
+          applyFilters();
+        });
+      }
 
       buttons.forEach((btn) => {
         btn.addEventListener("click", function () {
@@ -1120,6 +1175,8 @@
           setCardState(targetId, false, false);
         });
       });
+
+      applyFilters();
     })();
   </script>
 </body>
