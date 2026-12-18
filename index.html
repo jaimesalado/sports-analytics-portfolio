@@ -156,58 +156,30 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 0.5rem;
-      margin-bottom: 0.9rem;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
     }
     .index-box h2 {
       font-size: 1.15rem;
       color: var(--text);
     }
+    .index-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
     .index-hint {
       font-size: 0.85rem;
       color: var(--muted);
-    }
-    .controls-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
-    }
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-    }
-    .filter-btn {
-      background: rgba(15, 23, 42, 0.65);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      border-radius: 999px;
-      padding: 0.34rem 0.85rem;
-      font-size: 0.82rem;
-      font-weight: 600;
-      font-family: inherit;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .filter-btn:hover {
-      color: var(--text);
-      border-color: var(--accent);
-    }
-    .filter-btn.is-active {
-      background: var(--accent);
-      color: #0f172a;
-      border-color: var(--accent);
     }
     .origin-select {
       background: rgba(15, 23, 42, 0.85);
       border: 1px solid var(--border);
       color: var(--text);
       border-radius: 10px;
-      padding: 0.38rem 0.75rem;
-      font-size: 0.84rem;
+      padding: 0.42rem 0.85rem;
+      font-size: 0.86rem;
       font-family: inherit;
       cursor: pointer;
     }
@@ -509,146 +481,136 @@
       </div>
     </header>
 
-    <nav class="index-box" aria-label="Índice y filtros de proyectos">
+    <nav class="index-box" aria-label="Índice y filtro de proyectos">
       <div class="index-header">
         <h2>Índice de proyectos</h2>
-        <span class="index-hint" id="results-count">Mostrando todos (11)</span>
-      </div>
-
-      <div class="controls-row">
-        <div class="filter-bar" role="group" aria-label="Filtrar proyectos por área">
-          <button type="button" class="filter-btn is-active" data-area="all">Todos</button>
-          <button type="button" class="filter-btn" data-area="data-eng">Data Engineering</button>
-          <button type="button" class="filter-btn" data-area="tactica">Táctica</button>
-          <button type="button" class="filter-btn" data-area="scouting">Scouting</button>
-          <button type="button" class="filter-btn" data-area="apps-ml">Apps &amp; ML</button>
+        <div class="index-controls">
+          <span class="index-hint" id="results-count">Mostrando todos (11)</span>
+          <select id="origin-filter" class="origin-select" aria-label="Filtrar por procedencia">
+            <option value="all">Todos</option>
+            <option value="sdc">Sports Data Campus</option>
+            <option value="afecfa">AFECFA</option>
+            <option value="personal">Proyecto propio</option>
+          </select>
         </div>
-
-        <select id="origin-filter" class="origin-select" aria-label="Filtrar por origen">
-          <option value="all">Origen: Todos</option>
-          <option value="sdc">Sports Data Campus</option>
-          <option value="afecfa">AFECFA</option>
-          <option value="personal">Proyecto propio</option>
-          <option value="otros">Open Data / Otros</option>
-        </select>
       </div>
 
       <ul class="index-list">
-        <li class="index-item" data-area="data-eng scouting" data-origin="sdc">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-1" aria-expanded="false" aria-controls="proyecto-1">
             <span class="index-title">Radiografía ofensiva y juego aéreo en LaLiga 24/25</span>
             <span class="index-right">
-              <span class="origin-chip">SDC</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">Databricks · Visualización</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="data-eng" data-origin="sdc">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-2" aria-expanded="false" aria-controls="proyecto-2">
             <span class="index-title">Análisis de Datos LaLiga 2024-2025 con PySpark en Databricks</span>
             <span class="index-right">
-              <span class="origin-chip">SDC</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">PySpark · Databricks</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="data-eng" data-origin="sdc">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-3" aria-expanded="false" aria-controls="proyecto-3">
             <span class="index-title">Consultas SQL sobre Datos de Fútbol con MySQL (LaLiga 17/18)</span>
             <span class="index-right">
-              <span class="origin-chip">SDC</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">SQL · MySQL</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="data-eng" data-origin="sdc">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-4" aria-expanded="false" aria-controls="proyecto-4">
             <span class="index-title">Consultas sobre Datos de Fútbol con MongoDB (LaLiga 18/19)</span>
             <span class="index-right">
-              <span class="origin-chip">SDC</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">NoSQL · MongoDB</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="apps-ml tactica" data-origin="sdc">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-5" aria-expanded="false" aria-controls="proyecto-5">
             <span class="index-title">Análisis de Eventos y Mapas de Goles en LaLiga (2020-2021) con Python</span>
             <span class="index-right">
-              <span class="origin-chip">SDC</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">Python · Matplotlib</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="apps-ml tactica scouting" data-origin="otros">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-6" aria-expanded="false" aria-controls="proyecto-6">
             <span class="index-title">Análisis Táctico Final Champions League 2013-2014 (Real Madrid 4-1 Atlético)</span>
             <span class="index-right">
-              <span class="origin-chip">Open Data</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">Python · StatsBomb</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="apps-ml tactica scouting" data-origin="otros">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-7" aria-expanded="false" aria-controls="proyecto-7">
             <span class="index-title">Red de Pases del FC Barcelona en la Final de Champions League 2009</span>
             <span class="index-right">
-              <span class="origin-chip">Open Data</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">Python · StatsBomb · mplsoccer</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="tactica scouting" data-origin="sdc">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-8" aria-expanded="false" aria-controls="proyecto-8">
             <span class="index-title">Análisis de Scouting Málaga CF vs Real Betis (LaLiga 2015/2016 · 10 Jornadas)</span>
             <span class="index-right">
-              <span class="origin-chip">SDC</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">Python · Power BI · StatsBomb</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="tactica scouting" data-origin="sdc">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-9" aria-expanded="false" aria-controls="proyecto-9">
             <span class="index-title">Informe Táctico Sevilla FC (LaLiga 2015-2016 · Unai Emery)</span>
             <span class="index-right">
-              <span class="origin-chip">SDC</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">Análisis Táctico · Video · Datos</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="apps-ml tactica scouting" data-origin="sdc">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-10" aria-expanded="false" aria-controls="proyecto-10">
             <span class="index-title">PFM: El Scouting de Qatar 2022 al Descubierto (BEPRO · Streamlit · ML)</span>
             <span class="index-right">
-              <span class="origin-chip">SDC</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">Python · Streamlit · KMeans</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
         </li>
 
-        <li class="index-item" data-area="apps-ml tactica scouting" data-origin="otros">
+        <li class="index-item" data-origin="afecfa">
           <button type="button" class="index-btn" data-target="proyecto-11" aria-expanded="false" aria-controls="proyecto-11">
             <span class="index-title">Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)</span>
             <span class="index-right">
-              <span class="origin-chip">Eventing</span>
+              <span class="origin-chip">AFECFA</span>
               <span class="index-meta">Python · Eventing · LaLiga</span>
               <span class="index-state">Abrir</span>
             </span>
@@ -662,7 +624,6 @@
         Selecciona un proyecto en el índice superior para ver su resumen, accesos y visor.
       </p>
 
-      <!-- Tarjetas 1 a 11 intactas -->
       <article id="proyecto-1" class="card">
         <div class="card-header">
           <h3>Radiografía ofensiva y juego aéreo en LaLiga 24/25</h3>
@@ -1044,7 +1005,8 @@
         <p class="meta">
           <strong>Herramientas:</strong> Python · pandas · Visualización &nbsp;|&nbsp;
           <strong>Datos:</strong> opta_eventing.xlsx (Sevilla FC · 10 partidos del 2024-01-08 al 2024-03-18) &nbsp;|&nbsp;
-          <strong>Competición:</strong> LaLiga 2023-2024
+          <strong>Competición:</strong> LaLiga 2023-2024 &nbsp;|&nbsp;
+          <strong>Origen:</strong> AFECFA
         </p>
         <p>Exploración de datos de eventos y cálculo de resultados, goles y puntos del Sevilla FC a lo largo de 10 encuentros de LaLiga entre enero y marzo de 2024.</p>
         <ul class="highlights">
@@ -1078,7 +1040,6 @@
 
   <script>
     (function () {
-      const areaButtons = document.querySelectorAll(".filter-btn[data-area]");
       const originSelect = document.getElementById("origin-filter");
       const indexItems = document.querySelectorAll(".index-item");
       const countEl = document.getElementById("results-count");
@@ -1087,22 +1048,19 @@
       const closeButtons = document.querySelectorAll(".close-btn");
       const emptyState = document.getElementById("empty-state");
 
-      let currentArea = "all";
-      let currentOrigin = "all";
-
-      function applyFilters() {
+      function applyFilter() {
+        const selected = originSelect ? originSelect.value : "all";
         let visible = 0;
+
         indexItems.forEach((item) => {
-          const areas = (item.getAttribute("data-area") || "").split(/\s+/);
           const origin = item.getAttribute("data-origin") || "";
-          const matchArea = currentArea === "all" || areas.includes(currentArea);
-          const matchOrigin = currentOrigin === "all" || origin === currentOrigin;
-          const show = matchArea && matchOrigin;
+          const show = selected === "all" || origin === selected;
           item.classList.toggle("is-hidden", !show);
           if (show) visible++;
         });
+
         if (countEl) {
-          countEl.textContent = visible === indexItems.length
+          countEl.textContent = selected === "all"
             ? "Mostrando todos (" + visible + ")"
             : "Mostrando " + visible + " de " + indexItems.length;
         }
@@ -1146,19 +1104,8 @@
         }
       }
 
-      areaButtons.forEach((btn) => {
-        btn.addEventListener("click", function () {
-          currentArea = btn.getAttribute("data-area") || "all";
-          areaButtons.forEach((b) => b.classList.toggle("is-active", b === btn));
-          applyFilters();
-        });
-      });
-
       if (originSelect) {
-        originSelect.addEventListener("change", function (e) {
-          currentOrigin = e.target.value;
-          applyFilters();
-        });
+        originSelect.addEventListener("change", applyFilter);
       }
 
       buttons.forEach((btn) => {
@@ -1176,7 +1123,7 @@
         });
       });
 
-      applyFilters();
+      applyFilter();
     })();
   </script>
 </body>
