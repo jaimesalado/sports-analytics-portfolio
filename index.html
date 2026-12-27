@@ -490,7 +490,6 @@
             <option value="all">Todos</option>
             <option value="sdc">Sports Data Campus</option>
             <option value="afecfa">AFECFA</option>
-            <option value="personal">Proyecto propio</option>
           </select>
         </div>
       </div>
@@ -617,11 +616,11 @@
           </button>
         </li>
 
-        <li class="index-item" data-origin="personal">
+        <li class="index-item" data-origin="sdc">
           <button type="button" class="index-btn" data-target="proyecto-12" aria-expanded="false" aria-controls="proyecto-12">
             <span class="index-title">Análisis RFEF Temporada 2024-2025: Pipeline End-to-End y Power BI</span>
             <span class="index-right">
-              <span class="origin-chip">Proyecto propio</span>
+              <span class="origin-chip">Sports Data Campus</span>
               <span class="index-meta">Python · MySQL · Power BI</span>
               <span class="index-state">Abrir</span>
             </span>
@@ -815,6 +814,8 @@
         </div>
       </article>
 
+      <!-- Pega aquí tus <article id="proyecto-6"> a <article id="proyecto-11"> si ya los tienes en tu archivo local -->
+
       <article id="proyecto-12" class="card">
         <div class="card-header">
           <h3>Análisis RFEF Temporada 2024-2025: Pipeline End-to-End y Power BI</h3>
@@ -826,25 +827,25 @@
         <p class="meta">
           <strong>Stack:</strong> Python · API-Football v3 · MySQL · Power BI &amp; DAX &nbsp;|&nbsp;
           <strong>Cobertura:</strong> 27 competiciones · 8.682 partidos · 498 clubes · 540 goleadores &nbsp;|&nbsp;
-          <strong>Origen:</strong> Proyecto propio (Diciembre 2026)
+          <strong>Origen:</strong> Máster en IA Aplicada al Deporte (Sports Data Campus)[cite: 4]
         </p>
         <p>
           Arquitectura reproducible de ingesta, gobernanza relacional y visualización interactiva para monitorizar
           competiciones españolas desde LaLiga EA Sports y LaLiga Hypermotion hasta Primera, Segunda y Tercera
-          Federación[cite: 6, 7, 8, 9, 10].
+          Federación[cite: 4].
         </p>
         <ul class="highlights">
-          <li><strong>Ingesta y trazabilidad:</strong> Extracción automatizada con variables de entorno, reintentos ante 429, logs CSV y deduplicación por <code>fixture_id</code>[cite: 9].</li>
-          <li><strong>Gobernanza en MySQL:</strong> Upserts idempotentes sobre tablas <code>fixtures_2024</code>, <code>leagues_2024</code>, <code>standings_2024</code>, <code>teams_2024</code> y <code>topscorers_2024_clean</code>[cite: 9].</li>
-          <li><strong>Cuadro de mando 16:9 y scouting:</strong> Cuadrantes de eficiencia ofensiva/defensiva, factor campo local/visitante (100 % apiladas) y proyección de goleadores por <code>G/90</code>[cite: 7, 9, 10, 13, 14].</li>
+          <li><strong>Ingesta y trazabilidad:</strong> Extracción automatizada con variables de entorno, reintentos ante 429, logs CSV y deduplicación por <code>fixture_id</code>.</li>
+          <li><strong>Gobernanza en MySQL:</strong> Upserts idempotentes sobre tablas <code>fixtures_2024</code>, <code>leagues_2024</code>, <code>standings_2024</code>, <code>teams_2024</code> y <code>topscorers_2024_clean</code>.</li>
+          <li><strong>Cuadro de mando 16:9 y scouting:</strong> Cuadrantes de eficiencia ofensiva/defensiva, factor campo local/visitante (100 % apiladas) y proyección de goleadores por <code>G/90</code>.</li>
         </ul>
         <div class="uses-grid">
-          <div class="use-box"><h4>Factor campo y áreas</h4><p>Contrastar goles a favor/en contra por partido y splits casa/fuera para explicar lideratos y descensos[cite: 7, 10, 12, 13].</p></div>
-          <div class="use-box"><h4>Scouting federativo</h4><p>Detectar perfiles con salto de categoría mediante eficacia normalizada por 90 minutos[cite: 7, 10, 14].</p></div>
-          <div class="use-box"><h4>Reproducibilidad</h4><p>Reutilizar el mismo modelo DAX filtrando por competición o grupo sin duplicar informes[cite: 9, 10].</p></div>
+          <div class="use-box"><h4>Factor campo y áreas</h4><p>Contrastar goles a favor/en contra por partido y splits casa/fuera para explicar lideratos y descensos.</p></div>
+          <div class="use-box"><h4>Scouting federativo</h4><p>Detectar perfiles con salto de categoría mediante eficacia normalizada por 90 minutos.</p></div>
+          <div class="use-box"><h4>Reproducibilidad</h4><p>Reutilizar el mismo modelo DAX filtrando por competición o grupo sin duplicar informes.</p></div>
         </div>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Presentación y memoria del proyecto en PDF (credenciales omitidas)[cite: 9].</p>
+          <p><strong>Documento:</strong> Presentación y memoria del proyecto en PDF (credenciales omitidas).</p>
           <div class="btn-group">
             <a class="btn-link" href="./analisis_rfef_2024_2025_api_football.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
