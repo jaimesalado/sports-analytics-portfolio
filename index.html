@@ -485,7 +485,7 @@
       <div class="index-header">
         <h2>Índice de proyectos</h2>
         <div class="index-controls">
-          <span class="index-hint" id="results-count">Mostrando todos (11)</span>
+          <span class="index-hint" id="results-count">Mostrando todos (12)</span>
           <select id="origin-filter" class="origin-select" aria-label="Filtrar por procedencia">
             <option value="all">Todos</option>
             <option value="sdc">Sports Data Campus</option>
@@ -612,6 +612,17 @@
             <span class="index-right">
               <span class="origin-chip">AFECFA</span>
               <span class="index-meta">Python · Eventing · LaLiga</span>
+              <span class="index-state">Abrir</span>
+            </span>
+          </button>
+        </li>
+
+        <li class="index-item" data-origin="personal">
+          <button type="button" class="index-btn" data-target="proyecto-12" aria-expanded="false" aria-controls="proyecto-12">
+            <span class="index-title">Análisis RFEF Temporada 2024-2025: Pipeline End-to-End y Power BI</span>
+            <span class="index-right">
+              <span class="origin-chip">Proyecto propio</span>
+              <span class="index-meta">Python · MySQL · Power BI</span>
               <span class="index-state">Abrir</span>
             </span>
           </button>
@@ -791,339 +802,127 @@
           <li><strong>Posiciones y evolución:</strong> Goles según <code>real_position</code> y evolución mensual de los goles del Real Madrid de septiembre a mayo.</li>
           <li><strong>Mapas de goles:</strong> Función <code>pintar_campo</code> para comparar goles con <code>x &lt;= 83</code> (Benzema y Messi) y localizar el gol desde <code>x &gt;= 50</code> de menor <code>x</code>: Jorge de Frutos en <code>(52.8, 4.3)</code>.</li>
         </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Finalización</h4><p>Ubicar zonas de remate, profundidad de gol y eficacia por demarcación.</p></div>
-          <div class="use-box"><h4>Seguimiento de equipos</h4><p>Observar ritmos goleadores mensuales y volumen de acciones por club.</p></div>
-          <div class="use-box"><h4>Visualización táctica</h4><p>Representar coordenadas <code>(x, y)</code> sobre el campo para comunicar hallazgos.</p></div>
-        </div>
         <div class="action-bar">
-          <p><strong>Archivos:</strong> Notebook de Jupyter (.ipynb) con código y memoria en PDF.</p>
+          <p><strong>Documento:</strong> Memoria y visualizaciones en PDF.</p>
           <div class="btn-group">
-            <a class="btn-link" href="./practica-m4t1-python-laliga-20-21.ipynb" target="_blank" rel="noopener noreferrer">Ver notebook (.ipynb)</a>
-            <a class="btn-link secondary" href="./practica-m4t1-python-laliga-20-21.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            <a class="btn-link" href="./eventos-laliga-20-21-python.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./practica-m4t1-python-laliga-20-21.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis de Eventos y Mapas de Goles en Python">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./practica-m4t1-python-laliga-20-21.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./eventos-laliga-20-21-python.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis de Eventos y Mapas de Goles en LaLiga 2020-2021">
+            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./eventos-laliga-20-21-python.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
 
-      <article id="proyecto-6" class="card">
+      <article id="proyecto-12" class="card">
         <div class="card-header">
-          <h3>Análisis Táctico Final Champions League 2013-2014 (Real Madrid 4-1 Atlético)</h3>
+          <h3>Análisis RFEF Temporada 2024-2025: Pipeline End-to-End y Power BI</h3>
           <div class="card-actions">
-            <span class="tag">Informe PDF · Python</span>
-            <button type="button" class="close-btn" data-close="proyecto-6">Cerrar</button>
+            <span class="tag">Pipeline · MySQL · Power BI</span>
+            <button type="button" class="close-btn" data-close="proyecto-12">Cerrar</button>
           </div>
         </div>
         <p class="meta">
-          <strong>Herramientas:</strong> Python · pandas · numpy · matplotlib · seaborn · mplsoccer &nbsp;|&nbsp;
-          <strong>Datos:</strong> StatsBomb Open Event Data · Final UCL 2013-2014 (Lisboa)
+          <strong>Stack:</strong> Python · API-Football v3 · MySQL · Power BI &amp; DAX &nbsp;|&nbsp;
+          <strong>Cobertura:</strong> 27 competiciones · 8.682 partidos · 498 clubes · 540 goleadores &nbsp;|&nbsp;
+          <strong>Origen:</strong> Proyecto propio (Diciembre 2026)
         </p>
-        <p>Análisis táctico y de <em>event data</em> del Real Madrid 4-1 Atlético de Madrid para evaluar eficacia defensiva, estructura de pase y peligrosidad ofensiva.</p>
+        <p>
+          Arquitectura reproducible de ingesta, gobernanza relacional y visualización interactiva para monitorizar
+          competiciones españolas desde LaLiga EA Sports y LaLiga Hypermotion hasta Primera, Segunda y Tercera
+          Federación[cite: 6, 7, 8, 9, 10].
+        </p>
         <ul class="highlights">
-          <li><strong>Tiros y eficacia:</strong> Mapas y barras de remates para contrastar volumen, acierto y zonas de finalización de ambos finalistas.</li>
-          <li><strong>Redes de pases:</strong> Estructuras asociativas y nodos de conexión sobre el campo de Real Madrid y Atlético.</li>
-          <li><strong>Recuperaciones zonales:</strong> Mapas de recuperaciones enmarcados en la cronología del partido (Godín 36', Ramos 93' y prórroga).</li>
+          <li><strong>Ingesta y trazabilidad:</strong> Extracción automatizada con variables de entorno, reintentos ante 429, logs CSV y deduplicación por <code>fixture_id</code>[cite: 9].</li>
+          <li><strong>Gobernanza en MySQL:</strong> Upserts idempotentes sobre tablas <code>fixtures_2024</code>, <code>leagues_2024</code>, <code>standings_2024</code>, <code>teams_2024</code> y <code>topscorers_2024_clean</code>[cite: 9].</li>
+          <li><strong>Cuadro de mando 16:9 y scouting:</strong> Cuadrantes de eficiencia ofensiva/defensiva, factor campo local/visitante (100 % apiladas) y proyección de goleadores por <code>G/90</code>[cite: 7, 9, 10, 13, 14].</li>
         </ul>
         <div class="uses-grid">
-          <div class="use-box"><h4>Análisis de partido</h4><p>Contrastar la lectura narrativa de una final con métricas de tiros y pases.</p></div>
-          <div class="use-box"><h4>Cuerpo técnico</h4><p>Evaluar cómo responden pase y densidad defensiva en escenarios de prórroga.</p></div>
-          <div class="use-box"><h4>Comunicación táctica</h4><p>Visualizar conceptos de juego combinando <em>event data</em> y contexto.</p></div>
+          <div class="use-box"><h4>Factor campo y áreas</h4><p>Contrastar goles a favor/en contra por partido y splits casa/fuera para explicar lideratos y descensos[cite: 7, 10, 12, 13].</p></div>
+          <div class="use-box"><h4>Scouting federativo</h4><p>Detectar perfiles con salto de categoría mediante eficacia normalizada por 90 minutos[cite: 7, 10, 14].</p></div>
+          <div class="use-box"><h4>Reproducibilidad</h4><p>Reutilizar el mismo modelo DAX filtrando por competición o grupo sin duplicar informes[cite: 9, 10].</p></div>
         </div>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Informe visual en PDF generado con Python y StatsBomb.</p>
+          <p><strong>Documento:</strong> Presentación y memoria del proyecto en PDF (credenciales omitidas)[cite: 9].</p>
           <div class="btn-group">
-            <a class="btn-link" href="./final-champions-2013-2014-python.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+            <a class="btn-link" href="./analisis_rfef_2024_2025_api_football.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./final-champions-2013-2014-python.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis Final Champions League 2013-2014">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./final-champions-2013-2014-python.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
-          </object>
-        </div>
-      </article>
-
-      <article id="proyecto-7" class="card">
-        <div class="card-header">
-          <h3>Red de Pases del FC Barcelona en la Final de Champions League 2009</h3>
-          <div class="card-actions">
-            <span class="tag">Notebook + PDF · Python</span>
-            <button type="button" class="close-btn" data-close="proyecto-7">Cerrar</button>
-          </div>
-        </div>
-        <p class="meta">
-          <strong>Herramientas:</strong> Python · pandas · numpy · matplotlib · mplsoccer &nbsp;|&nbsp;
-          <strong>Datos:</strong> StatsBomb Open Event Data · Final UCL 2009 (FC Barcelona)
-        </p>
-        <p>Construcción y visualización de la red de pases completados (<em>pass network</em>) del FC Barcelona en la final de la Champions League de 2009.</p>
-        <ul class="highlights">
-          <li><strong>Mapeo de jugadores:</strong> Selección de pases completados y cruce con alineaciones y dorsales para identificar emisor y receptor.</li>
-          <li><strong>Posiciones medias y peso:</strong> Coordenadas medias por futbolista, tamaño de nodo proporcional al volumen y grosor según parejas frecuentes.</li>
-          <li><strong>Lectura espacial:</strong> Representación sobre terreno StatsBomb para observar líneas de pase y zonas de progresión.</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Análisis táctico</h4><p>Identificar parejas de pase dominantes, alturas medias y vías de progresión.</p></div>
-          <div class="use-box"><h4>Cuerpo técnico</h4><p>Detectar patrones de circulación para plantear ajustes posicionales o de presión.</p></div>
-          <div class="use-box"><h4>Visualización</h4><p>Sintetizar la circulación del partido en un grafo claro sobre el campo.</p></div>
-        </div>
-        <div class="action-bar">
-          <p><strong>Archivos:</strong> Notebook de Jupyter (.ipynb) con el código y memoria en PDF.</p>
-          <div class="btn-group">
-            <a class="btn-link" href="./analisis_pases_barcelona_final_ucl_2009.ipynb" target="_blank" rel="noopener noreferrer">Ver notebook (.ipynb)</a>
-            <a class="btn-link secondary" href="./analisis_pases_barcelona_final_ucl_2009.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
-          </div>
-        </div>
-        <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./analisis_pases_barcelona_final_ucl_2009.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Red de Pases del FC Barcelona Final UCL 2009">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./analisis_pases_barcelona_final_ucl_2009.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
-          </object>
-        </div>
-      </article>
-
-      <article id="proyecto-8" class="card">
-        <div class="card-header">
-          <h3>Análisis de Scouting Málaga CF vs Real Betis (LaLiga 2015/2016 · 10 Jornadas)</h3>
-          <div class="card-actions">
-            <span class="tag">Informe PDF · Power BI</span>
-            <button type="button" class="close-btn" data-close="proyecto-8">Cerrar</button>
-          </div>
-        </div>
-        <p class="meta">
-          <strong>Herramientas:</strong> Python · Power Query · Power BI &nbsp;|&nbsp;
-          <strong>Datos:</strong> StatsBomb Open Data · LaLiga 2015-2016 (10 jornadas) &nbsp;|&nbsp;
-          <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus / UCAM)
-        </p>
-        <p>Informe táctico del rival en el rol de analista del Málaga CF para preparar el duelo ante el Real Betis tras las 10 primeras jornadas.</p>
-        <ul class="highlights">
-          <li><strong>Radiografía del Betis:</strong> 12 puntos (40,0 %), 10 goles a favor y 16 en contra, con el juego posicional como origen principal de peligro.</li>
-          <li><strong>Rubén Castro:</strong> 6 goles frente a 2,73 xG, exigiendo ayudas defensivas y marcaje estrecho.</li>
-          <li><strong>Pérdidas y plan de partido:</strong> Pérdidas en iniciación del Betis (Westermann 9, Vargas 8, Bruno 7, Piccini 6) frente a pérdidas propias en laterales del Málaga (Rosales 14, Boka 10, Angeleri 8, Weligton 7).</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Plan de partido</h4><p>Bloque medio-alto para frenar su juego posicional y vigilar segundas jugadas.</p></div>
-          <div class="use-box"><h4>Presión y robo</h4><p>Orientar la presión hacia su perfil izquierdo defensivo bajo presión.</p></div>
-          <div class="use-box"><h4>Ajustes propios</h4><p>Corregir pérdidas en laterales del Málaga y reforzar ayudas sobre Rubén Castro.</p></div>
-        </div>
-        <div class="action-bar">
-          <p><strong>Documento:</strong> Informe táctico en PDF basado en dashboard de Power BI.</p>
-          <div class="btn-group">
-            <a class="btn-link" href="./Informe_Tactico_Malaga_Betis_LaLiga%202015-2016.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
-          </div>
-        </div>
-        <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./Informe_Tactico_Malaga_Betis_LaLiga%202015-2016.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis de Scouting Málaga CF vs Real Betis">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./Informe_Tactico_Malaga_Betis_LaLiga%202015-2016.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
-          </object>
-        </div>
-      </article>
-
-      <article id="proyecto-9" class="card">
-        <div class="card-header">
-          <h3>Informe Táctico Sevilla FC (LaLiga 2015-2016 · Unai Emery)</h3>
-          <div class="card-actions">
-            <span class="tag">Informe PDF · Táctica y Datos</span>
-            <button type="button" class="close-btn" data-close="proyecto-9">Cerrar</button>
-          </div>
-        </div>
-        <p class="meta">
-          <strong>Enfoque:</strong> Análisis táctico, métricas de evento y secuencias de partido &nbsp;|&nbsp;
-          <strong>Contexto:</strong> Sevilla FC · Temporada 2015-2016 (Jornada 29 · 48 pts, 5.ª posición) &nbsp;|&nbsp;
-          <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
-        </p>
-        <p>Estudio táctico del Sevilla FC de Unai Emery en LaLiga 2015-2016 (con referencia a Eibar, Getafe y Villarreal), cubriendo sistema 1-4-2-3-1, dashboard estadístico, roles individuales, fases, transiciones y ABP.</p>
-        <ul class="highlights">
-          <li><strong>Situación y estructura:</strong> 5.º en jornada 29 con 48 puntos (13V, 9E, 7D; 43 GF, 31 GC; +12 DG) y base en 1-4-2-3-1 con Sergio Rico, Banega, N'Zonzi, Carriço, Rami, Trémoulinas, Gameiro y Llorente.</li>
-          <li><strong>Métricas y roles:</strong> Recuperaciones, pases completados y claves, tiros y mapas en el campo, destacando a Banega (organizador), N'Zonzi (ancla y juego aéreo) y Trémoulinas (amplitud y centros).</li>
-          <li><strong>Fases, transiciones y ABP:</strong> Alternancia entre posesión elaborada y verticalidad tras robo, presión inmediata para temporizar, vulnerabilidad ante circulación a 1-2 toques y basculaciones rápidas, córners trabajados y marcaje mixto.</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Fase ofensiva y transiciones</h4><p>Vigilar saques directos, desmarques a la espalda y salidas verticales tras robo.</p></div>
-          <div class="use-box"><h4>Cómo atacar al bloque</h4><p>Circular a 1-2 toques, cambiar de orientación y buscar tercer hombre.</p></div>
-          <div class="use-box"><h4>Balón parado (ABP)</h4><p>Preparar defensas ante aclarados/bloqueos y proteger contras ante su marcaje mixto.</p></div>
-        </div>
-        <div class="action-bar">
-          <p><strong>Documento:</strong> Informe táctico en PDF del Sevilla FC (2015-2016).</p>
-          <div class="btn-group">
-            <a class="btn-link" href="./informe_sevilla_fc_laliga_2015_2016.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
-          </div>
-        </div>
-        <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./informe_sevilla_fc_laliga_2015_2016.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Informe Táctico Sevilla FC LaLiga 2015-2016">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./informe_sevilla_fc_laliga_2015_2016.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
-          </object>
-        </div>
-      </article>
-
-      <article id="proyecto-10" class="card">
-        <div class="card-header">
-          <h3>PFM: El Scouting de Qatar 2022 al Descubierto (BEPRO · Streamlit · ML)</h3>
-          <div class="card-actions">
-            <span class="tag">PFM · Streamlit &amp; ML</span>
-            <button type="button" class="close-btn" data-close="proyecto-10">Cerrar</button>
-          </div>
-        </div>
-        <p class="meta">
-          <strong>Stack:</strong> Python · pandas · NumPy · scikit-learn · statsmodels · mplsoccer · matplotlib · plotly · Streamlit &nbsp;|&nbsp;
-          <strong>Datos:</strong> BEPRO Qatar 2022 (32 selecciones, 64 partidos, 842 jugadores) + Kaggle 5 grandes ligas 2022/2023 &nbsp;|&nbsp;
-          <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus / UCAM · Julio 2026)
-        </p>
-        <p>Plataforma interactiva de scouting y análisis táctico en Streamlit sobre datos BEPRO de Qatar 2022, con limpieza dinámica, normalización a 120×80 yardas, valoración por Z-Score y buscador de clones con Machine Learning.</p>
-        <ul class="highlights">
-          <li><strong>Pipeline y 6 módulos:</strong> Limpieza dinámica, segmentación por periodo (1T, 2T, prórroga) y cálculo de distancias en <em>General</em>, <em>Equipos</em>, <em>Comparativa Selecciones</em>, <em>Jugadores</em>, <em>Comparativa Jugadores</em> y <em>Scouting</em>.</li>
-          <li><strong>Análisis colectivo e individual:</strong> KPIs globales, informes por grupo, eficacia de tiro/pase, formaciones en vivo, redes de pase, eficiencia distributiva, xG, bloque defensivo y mapas de jugador.</li>
-          <li><strong>Z-Score y Buscador de Clones (KMeans):</strong> Rating normalizado por 90 minutos y demarcación (1,0–10,0 y σ) más similitud y <em>KMeans</em> sobre 5 grandes ligas 2022/2023 (ej. alternativas tácticas a Sergio Busquets como Samuele Ricci).</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Scouting y mercado</h4><p>Evaluar rendimiento por rol y detectar clones en las 5 grandes ligas 22/23.</p></div>
-          <div class="use-box"><h4>Selecciones y rivales</h4><p>Analizar redes de pase, orientación, xG y mapas defensivos por periodo.</p></div>
-          <div class="use-box"><h4>Seguimiento individual</h4><p>Auditar zonas de pase, pérdidas, recuperaciones, recepciones y tiros.</p></div>
-        </div>
-        <div class="action-bar">
-          <p><strong>Documento:</strong> Presentación/memoria del PFM en PDF.</p>
-          <div class="btn-group">
-            <a class="btn-link" href="./pfm_scouting_qatar_2022_bepro_streamlit_ml.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
-          </div>
-        </div>
-        <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./pfm_scouting_qatar_2022_bepro_streamlit_ml.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="PFM El Scouting de Qatar 2022 al Descubierto">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./pfm_scouting_qatar_2022_bepro_streamlit_ml.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
-          </object>
-        </div>
-      </article>
-
-      <article id="proyecto-11" class="card">
-        <div class="card-header">
-          <h3>Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)</h3>
-          <div class="card-actions">
-            <span class="tag">Informe PDF · Python</span>
-            <button type="button" class="close-btn" data-close="proyecto-11">Cerrar</button>
-          </div>
-        </div>
-        <p class="meta">
-          <strong>Herramientas:</strong> Python · pandas · Visualización &nbsp;|&nbsp;
-          <strong>Datos:</strong> opta_eventing.xlsx (Sevilla FC · 10 partidos del 2024-01-08 al 2024-03-18) &nbsp;|&nbsp;
-          <strong>Competición:</strong> LaLiga 2023-2024 &nbsp;|&nbsp;
-          <strong>Origen:</strong> AFECFA
-        </p>
-        <p>Exploración de datos de eventos y cálculo de resultados, goles y puntos del Sevilla FC a lo largo de 10 encuentros de LaLiga entre enero y marzo de 2024.</p>
-        <ul class="highlights">
-          <li><strong>Filtrado y agregación por partido:</strong> Extracción de los registros del Sevilla FC como local o visitante y agrupación por fecha para calcular goles a favor, en contra, diferencia de goles y puntos.</li>
-          <li><strong>Balance del tramo analizado:</strong> 2 victorias (20,0 %), 3 empates (30,0 %) y 5 derrotas (50,0 %), sumando 9 puntos de 30 posibles.</li>
-          <li><strong>Registro goleador:</strong> 12 goles a favor y 19 goles en contra, con un balance de goles (<em>golaverage</em>) de -7 en los 10 partidos.</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Seguimiento de dinámica</h4><p>Medir la evolución de puntos y resultados en un tramo competitivo concreto.</p></div>
-          <div class="use-box"><h4>Balance ofensivo y defensivo</h4><p>Contrastar goles marcados, encajados y diferencia de goles por encuentro.</p></div>
-          <div class="use-box"><h4>Soporte al análisis</h4><p>Disponer de una tabla y gráficos base para contextualizar el rendimiento del equipo.</p></div>
-        </div>
-        <div class="action-bar">
-          <p><strong>Documento:</strong> Informe en PDF con el análisis y visualizaciones.</p>
-          <div class="btn-group">
-            <a class="btn-link" href="./analisis_sevilla_fc_laliga_2024.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
-          </div>
-        </div>
-        <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./analisis_sevilla_fc_laliga_2024.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./analisis_sevilla_fc_laliga_2024.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./analisis_rfef_2024_2025_api_football.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis RFEF Temporada 2024-2025 API-Football">
+            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./analisis_rfef_2024_2025_api_football.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
     </section>
 
     <footer>
-      Portafolio de Análisis de Datos e IA Aplicada al Deporte · Jaime Salado Muñoz
+      Jaime Salado Muñoz · Data, IA &amp; Football Analytics
     </footer>
   </div>
 
   <script>
     (function () {
-      const originSelect = document.getElementById("origin-filter");
-      const indexItems = document.querySelectorAll(".index-item");
-      const countEl = document.getElementById("results-count");
-      const buttons = document.querySelectorAll(".index-btn");
-      const cards = document.querySelectorAll(".card");
-      const closeButtons = document.querySelectorAll(".close-btn");
-      const emptyState = document.getElementById("empty-state");
+      const buttons = document.querySelectorAll('.index-btn');
+      const cards = document.querySelectorAll('.card');
+      const emptyState = document.getElementById('empty-state');
+      const filterSelect = document.getElementById('origin-filter');
+      const items = document.querySelectorAll('.index-item');
+      const countEl = document.getElementById('results-count');
 
-      function applyFilter() {
-        const selected = originSelect ? originSelect.value : "all";
-        let visible = 0;
-
-        indexItems.forEach((item) => {
-          const origin = item.getAttribute("data-origin") || "";
-          const show = selected === "all" || origin === selected;
-          item.classList.toggle("is-hidden", !show);
-          if (show) visible++;
-        });
-
-        if (countEl) {
-          countEl.textContent = selected === "all"
-            ? "Mostrando todos (" + visible + ")"
-            : "Mostrando " + visible + " de " + indexItems.length;
-        }
-      }
-
-      function loadPdfIfNeeded(card) {
-        const obj = card.querySelector("object.pdf-object[data-src]");
-        if (obj && !obj.getAttribute("data")) {
-          obj.setAttribute("data", obj.getAttribute("data-src"));
+      function loadPdf(card) {
+        const obj = card.querySelector('.pdf-object[data-src]');
+        if (obj && !obj.getAttribute('data')) {
+          obj.setAttribute('data', obj.getAttribute('data-src'));
         }
       }
 
       function syncEmptyState() {
-        const anyOpen = Array.from(cards).some((c) => c.classList.contains("is-open"));
-        if (emptyState) {
-          emptyState.style.display = anyOpen ? "none" : "block";
-        }
+        const anyOpen = Array.from(cards).some((c) => c.classList.contains('is-open'));
+        emptyState.style.display = anyOpen ? 'none' : 'block';
       }
 
-      function setCardState(targetId, shouldOpen, scrollIntoView) {
+      function toggleCard(targetId, forceOpen) {
         const card = document.getElementById(targetId);
-        const btn = document.querySelector('.index-btn[data-target="' + targetId + '"]');
+        const btn = document.querySelector(`.index-btn[data-target="${targetId}"]`);
         if (!card || !btn) return;
 
-        card.classList.toggle("is-open", shouldOpen);
-        btn.setAttribute("aria-expanded", String(shouldOpen));
+        const isOpen = card.classList.contains('is-open');
+        const nextOpen = forceOpen !== undefined ? forceOpen : !isOpen;
 
-        const stateLabel = btn.querySelector(".index-state");
-        if (stateLabel) {
-          stateLabel.textContent = shouldOpen ? "Cerrar" : "Abrir";
+        card.classList.toggle('is-open', nextOpen);
+        btn.setAttribute('aria-expanded', String(nextOpen));
+        const stateLabel = btn.querySelector('.index-state');
+        if (stateLabel) stateLabel.textContent = nextOpen ? 'Cerrar' : 'Abrir';
+
+        if (nextOpen) {
+          loadPdf(card);
+          card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
-
-        if (shouldOpen) {
-          loadPdfIfNeeded(card);
-          syncEmptyState();
-          if (scrollIntoView) {
-            card.scrollIntoView({ behavior: "smooth", block: "start" });
-          }
-        } else {
-          syncEmptyState();
-        }
-      }
-
-      if (originSelect) {
-        originSelect.addEventListener("change", applyFilter);
+        syncEmptyState();
       }
 
       buttons.forEach((btn) => {
-        btn.addEventListener("click", function () {
-          const targetId = btn.getAttribute("data-target");
-          const isOpen = btn.getAttribute("aria-expanded") === "true";
-          setCardState(targetId, !isOpen, !isOpen);
-        });
+        btn.addEventListener('click', () => toggleCard(btn.dataset.target));
       });
 
-      closeButtons.forEach((closeBtn) => {
-        closeBtn.addEventListener("click", function () {
-          const targetId = closeBtn.getAttribute("data-close");
-          setCardState(targetId, false, false);
-        });
+      document.querySelectorAll('.close-btn').forEach((btn) => {
+        btn.addEventListener('click', () => toggleCard(btn.dataset.close, false));
       });
 
-      applyFilter();
+      filterSelect.addEventListener('change', () => {
+        const val = filterSelect.value;
+        let visible = 0;
+        items.forEach((item) => {
+          const match = val === 'all' || item.dataset.origin === val;
+          item.classList.toggle('is-hidden', !match);
+          if (match) visible += 1;
+        });
+        countEl.textContent = val === 'all'
+          ? `Mostrando todos (${visible})`
+          : `Mostrando ${visible} de ${items.length}`;
+      });
     })();
   </script>
 </body>
