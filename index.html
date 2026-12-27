@@ -387,6 +387,11 @@
       padding: 0.5rem 0.95rem;
       border-radius: 8px;
     }
+    .btn-link.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
     .btn-link:hover {
       opacity: 0.92;
     }
@@ -603,7 +608,7 @@
 
         <li class="index-item" data-origin="afecfa">
           <button type="button" class="index-btn" data-target="proyecto-11" aria-expanded="false" aria-controls="proyecto-11">
-            <span class="index-title">Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)</span>
+            <span class="index-title">Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (2024)</span>
             <span class="index-right">
               <span class="origin-chip">AFECFA</span>
               <span class="index-meta">Python · Eventing · LaLiga</span>
@@ -640,29 +645,17 @@
         </div>
         <p class="meta">
           <strong>Entorno:</strong> Databricks &nbsp;|&nbsp;
-          <strong>Dataset:</strong> laliga202425.csv (1ª División, 2024-2025) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Exploración y visualización de métricas clave de la temporada para traducir datos estadísticos en lecturas útiles para el análisis de jugadores y planteamientos tácticos.</p>
-        <ul class="highlights">
-          <li><strong>Producción goleadora y reparto por posición:</strong> 57,6 % delanteros, 30,5 % centrocampistas y 11,9 % defensas, con Kylian Mbappé liderando la tabla anotadora (31 goles).</li>
-          <li><strong>Dominio aéreo en defensa:</strong> Ranking de defensas con más duelos aéreos ganados, encabezado por Antonio Raíllo (132).</li>
-          <li><strong>Eficiencia vs. volumen:</strong> Gráficos de dispersión (<em>Goles/Asistencias</em> y <em>Tiros/Goles</em>) para identificar perfiles ofensivos completos y finalizadores eficientes.</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Scouting y mercado</h4><p>Valorar rendimiento, eficiencia ofensiva y fiabilidad aérea al evaluar perfiles.</p></div>
-          <div class="use-box"><h4>Cuerpo técnico</h4><p>Preparar estrategias defensivas ante amenazas rivales y acciones a balón parado.</p></div>
-          <div class="use-box"><h4>Medios y análisis</h4><p>Contextualizar el rendimiento individual y de demarcaciones más allá del marcador.</p></div>
-        </div>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Informe de visualización en PDF (sin código).</p>
+          <p><strong>Documento:</strong> Informe de visualización en PDF.</p>
           <div class="btn-group">
             <a class="btn-link" href="./laliga-24-25-databricks.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./laliga-24-25-databricks.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Informe de visualización LaLiga 24/25 en Databricks">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./laliga-24-25-databricks.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./laliga-24-25-databricks.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./laliga-24-25-databricks.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -676,30 +669,18 @@
           </div>
         </div>
         <p class="meta">
-          <strong>Motor:</strong> PySpark · Spark SQL en Databricks &nbsp;|&nbsp;
-          <strong>Dataset:</strong> laliga202425.csv (617 jugadores · 83 columnas) &nbsp;|&nbsp;
+          <strong>Motor:</strong> PySpark · Databricks &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Resolución de 10 ejercicios progresivos sobre el dataset de estadísticas de LaLiga 2024-2025 aplicando transformaciones y agregaciones del API de DataFrames de Spark.</p>
-        <ul class="highlights">
-          <li><strong>Exploración y agregaciones por equipo:</strong> Esquema, estadísticos descriptivos, goles por equipo y pases exitosos en campo contrario (Barcelona 12.945 y Real Madrid 11.735).</li>
-          <li><strong>Filtrado multicondición y columnas calculadas:</strong> Defensas con &gt;2.500 minutos y ≥4 goles (Cabrera, Mingueza y Vivian), éxito en duelos aéreos y goles + asistencias (Mbappé 34).</li>
-          <li><strong>Funciones, Window y pivotes:</strong> Función con <code>F.upper()</code>, <code>Window.partitionBy("team")</code> y <code>groupBy().pivot().count()</code> para reparto por equipo y posición.</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Scouting y perfiles</h4><p>Cruzar minutos, aportación ofensiva y duelos para detectar perfiles diferenciales.</p></div>
-          <div class="use-box"><h4>Análisis de plantilla</h4><p>Evaluar distribución posicional por club y pases en campo rival.</p></div>
-          <div class="use-box"><h4>Data engineering</h4><p>Estandarizar columnas, tratar nulos y estructurar consultas limpias en Spark.</p></div>
-        </div>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Memoria de práctica en PDF con extractos y resultados.</p>
+          <p><strong>Documento:</strong> Memoria de práctica en PDF.</p>
           <div class="btn-group">
             <a class="btn-link" href="./practica-m2-pyspark-laliga-24-25.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./practica-m2-pyspark-laliga-24-25.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Práctica Individual M2 PySpark LaLiga 2024-2025">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./practica-m2-pyspark-laliga-24-25.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./practica-m2-pyspark-laliga-24-25.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./practica-m2-pyspark-laliga-24-25.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -714,29 +695,17 @@
         </div>
         <p class="meta">
           <strong>Motor:</strong> MySQL &nbsp;|&nbsp;
-          <strong>Tabla:</strong> mod3_football_data (LaLiga SP1, 2017-2018 · 380 partidos) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Resolución de 6 consultas SQL progresivas sobre resultados partido a partido de la temporada 2017-2018.</p>
-        <ul class="highlights">
-          <li><strong>Esquema y volumen:</strong> Revisión de campos y claves con <code>DESCRIBE</code> / <code>SHOW COLUMNS</code> y recuento de los 380 partidos con <code>COUNT(*)</code>.</li>
-          <li><strong>Agregaciones y ordenación:</strong> Últimos 5 partidos ordenados por fecha y goles del Betis como local (35) con <code>SUM()</code> y <code>WHERE</code>.</li>
-          <li><strong>Lógica y valores únicos:</strong> Enfrentamientos Eibar–Alavés con <code>AND</code>/<code>OR</code> (2 partidos) y 7 rivales locales empatados al descanso frente al Barcelona con <code>DISTINCT</code> y <code>htr = 'D'</code>.</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Análisis de rivales</h4><p>Consultar históricos de enfrentamientos directos y comportamientos por localía.</p></div>
-          <div class="use-box"><h4>Scouting de resultados</h4><p>Extraer patrones concretos de rendimiento en casa y fuera o al descanso.</p></div>
-          <div class="use-box"><h4>Consultas ad-hoc</h4><p>Responder preguntas rápidas sobre bases de datos relacionales deportivas.</p></div>
-        </div>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Memoria de práctica en PDF con consultas y salidas en MySQL.</p>
+          <p><strong>Documento:</strong> Memoria de práctica en PDF.</p>
           <div class="btn-group">
             <a class="btn-link" href="./practica-m3t1-mysql-laliga-17-18.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./practica-m3t1-mysql-laliga-17-18.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Consultas SQL sobre Datos de Fútbol con MySQL">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./practica-m3t1-mysql-laliga-17-18.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./practica-m3t1-mysql-laliga-17-18.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./practica-m3t1-mysql-laliga-17-18.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -751,29 +720,17 @@
         </div>
         <p class="meta">
           <strong>Motor:</strong> MongoDB &nbsp;|&nbsp;
-          <strong>Colección:</strong> temporada1819 (LaLiga SP1, 2018-2019 · 380 documentos) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Resolución de 4 consultas sobre documentos JSON de LaLiga 2018-2019 usando recuentos, proyecciones y operadores de comparación.</p>
-        <ul class="highlights">
-          <li><strong>Recuento de documentos:</strong> Total de 380 partidos con <code>countDocuments({})</code> y 19 partidos en casa del Betis con <code>"HomeTeam": "Betis"</code>.</li>
-          <li><strong>Filtro y proyección:</strong> Fecha del Valladolid–Barcelona (<code>25/08/2018</code>) proyectando solo <code>Date</code> y ocultando <code>_id</code>.</li>
-          <li><strong>Operadores de comparación:</strong> 2 partidos con <code>$gt: 4</code> en goles locales y <code>$gte: 2</code> en visitantes: Barcelona 8-2 Huesca y Sevilla 5-2 Real Sociedad.</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Datos JSON / NoSQL</h4><p>Consultar colecciones documentales extrayendo solo los campos necesarios.</p></div>
-          <div class="use-box"><h4>Partidos atípicos</h4><p>Filtrar encuentros con umbrales numéricos o alto intercambio de goles.</p></div>
-          <div class="use-box"><h4>Seguimiento por club</h4><p>Consultar fechas, cruces y registros en casa o fuera de forma ágil.</p></div>
-        </div>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Memoria de práctica en PDF con consultas y resultados en MongoDB.</p>
+          <p><strong>Documento:</strong> Memoria de práctica en PDF.</p>
           <div class="btn-group">
             <a class="btn-link" href="./practica-m3t2-mongodb-laliga-18-19.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./practica-m3t2-mongodb-laliga-18-19.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Consultas sobre Datos de Fútbol con MongoDB">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./practica-m3t2-mongodb-laliga-18-19.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./practica-m3t2-mongodb-laliga-18-19.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./practica-m3t2-mongodb-laliga-18-19.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -787,25 +744,19 @@
           </div>
         </div>
         <p class="meta">
-          <strong>Herramientas:</strong> Python · pandas · matplotlib · seaborn &nbsp;|&nbsp;
-          <strong>Dataset:</strong> eventos_2020_2021.csv (LaLiga, 2020-2021) &nbsp;|&nbsp;
+          <strong>Herramientas:</strong> Python · pandas · matplotlib &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Análisis exploratorio de eventos de partido y visualización espacial sobre el campo en Python con mapas de coordenadas de gol.</p>
-        <ul class="highlights">
-          <li><strong>Eventos y goles:</strong> 356.832 eventos de tipo 1, 936 goles (<code>type_id == 16</code>) y volumen por club encabezado por Barcelona (42.470) y Real Madrid (38.190).</li>
-          <li><strong>Posiciones y evolución:</strong> Goles según <code>real_position</code> y evolución mensual de los goles del Real Madrid de septiembre a mayo.</li>
-          <li><strong>Mapas de goles:</strong> Función <code>pintar_campo</code> para comparar goles con <code>x &lt;= 83</code> (Benzema y Messi) y localizar el gol desde <code>x &gt;= 50</code> de menor <code>x</code>: Jorge de Frutos en <code>(52.8, 4.3)</code>.</li>
-        </ul>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Memoria y visualizaciones en PDF.</p>
+          <p><strong>Archivos:</strong> Informe en PDF y notebook de Python.</p>
           <div class="btn-group">
-            <a class="btn-link" href="./eventos-laliga-20-21-python.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+            <a class="btn-link" href="./practica-m4t1-python-laliga-20-21.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            <a class="btn-link secondary" href="./practica-m4t1-python-laliga-20-21.ipynb" target="_blank" rel="noopener noreferrer">Ver .ipynb</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./eventos-laliga-20-21-python.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis de Eventos y Mapas de Goles en LaLiga 2020-2021">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./eventos-laliga-20-21-python.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./practica-m4t1-python-laliga-20-21.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./practica-m4t1-python-laliga-20-21.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -814,25 +765,23 @@
         <div class="card-header">
           <h3>Análisis Táctico Final Champions League 2013-2014 (Real Madrid 4-1 Atlético)</h3>
           <div class="card-actions">
-            <span class="tag">Informe PDF · StatsBomb</span>
+            <span class="tag">Informe PDF · Python</span>
             <button type="button" class="close-btn" data-close="proyecto-6">Cerrar</button>
           </div>
         </div>
         <p class="meta">
           <strong>Herramientas:</strong> Python · StatsBomb &nbsp;|&nbsp;
-          <strong>Partido:</strong> Final UEFA Champions League 2013-2014 &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Estudio táctico sobre eventos del partido para contrastar el bloque bajo del Atlético y la progresión ofensiva del Real Madrid hasta la prórroga.</p>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Revisa o sustituye el nombre del PDF si usas otro archivo en tu carpeta.</p>
+          <p><strong>Documento:</strong> Informe táctico en PDF.</p>
           <div class="btn-group">
-            <a class="btn-link" href="./champions-2014-tactico.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+            <a class="btn-link" href="./final-champions-2013-2014-python.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./champions-2014-tactico.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis Táctico Final Champions League 2013-2014">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./champions-2014-tactico.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./final-champions-2013-2014-python.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./final-champions-2013-2014-python.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -847,19 +796,18 @@
         </div>
         <p class="meta">
           <strong>Herramientas:</strong> Python · StatsBomb · mplsoccer &nbsp;|&nbsp;
-          <strong>Partido:</strong> Final UEFA Champions League 2009 &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Visualización de red de pases y alturas medias para analizar la circulación interior y las conexiones clave del FC Barcelona.</p>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Revisa o sustituye el nombre del PDF si usas otro archivo en tu carpeta.</p>
+          <p><strong>Archivos:</strong> Informe en PDF y notebook de Python.</p>
           <div class="btn-group">
-            <a class="btn-link" href="./red-pases-barcelona-2009.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+            <a class="btn-link" href="./analisis_pases_barcelona_final_ucl_2009.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+            <a class="btn-link secondary" href="./analisis_pases_barcelona_final_ucl_2009.ipynb" target="_blank" rel="noopener noreferrer">Ver .ipynb</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./red-pases-barcelona-2009.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Red de Pases del FC Barcelona 2009">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./red-pases-barcelona-2009.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./analisis_pases_barcelona_final_ucl_2009.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./analisis_pases_barcelona_final_ucl_2009.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -874,19 +822,17 @@
         </div>
         <p class="meta">
           <strong>Herramientas:</strong> Python · Power BI · StatsBomb &nbsp;|&nbsp;
-          <strong>Muestra:</strong> LaLiga 2015/2016 (10 jornadas) &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Comparativa de perfiles y rendimiento colectivo entre Málaga CF y Real Betis combinando tratamiento en Python y visualización en Power BI.</p>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Revisa o sustituye el nombre del PDF si usas otro archivo en tu carpeta.</p>
+          <p><strong>Documento:</strong> Renombra el archivo en GitHub sin espacios para evitar 404.</p>
           <div class="btn-group">
-            <a class="btn-link" href="./scouting-malaga-betis-15-16.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+            <a class="btn-link" href="./informe_tactico_malaga_betis_laliga_2015_2016.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./scouting-malaga-betis-15-16.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis de Scouting Málaga CF vs Real Betis">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./scouting-malaga-betis-15-16.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./informe_tactico_malaga_betis_laliga_2015_2016.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./informe_tactico_malaga_betis_laliga_2015_2016.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -901,19 +847,17 @@
         </div>
         <p class="meta">
           <strong>Enfoque:</strong> Análisis Táctico · Video · Datos &nbsp;|&nbsp;
-          <strong>Temporada:</strong> LaLiga 2015-2016 &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Lectura de modelo de juego, transiciones y comportamientos colectivos del Sevilla FC de Unai Emery apoyada en vídeo y métricas.</p>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Revisa o sustituye el nombre del PDF si usas otro archivo en tu carpeta.</p>
+          <p><strong>Documento:</strong> Informe táctico en PDF.</p>
           <div class="btn-group">
-            <a class="btn-link" href="./informe-tactico-sevilla-15-16.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+            <a class="btn-link" href="./informe_sevilla_fc_laliga_2015_2016.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./informe-tactico-sevilla-15-16.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Informe Táctico Sevilla FC 2015-2016">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./informe-tactico-sevilla-15-16.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./informe_sevilla_fc_laliga_2015_2016.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./informe_sevilla_fc_laliga_2015_2016.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -928,26 +872,24 @@
         </div>
         <p class="meta">
           <strong>Stack:</strong> Python · Streamlit · KMeans · BEPRO &nbsp;|&nbsp;
-          <strong>Contexto:</strong> Mundial Qatar 2022 &nbsp;|&nbsp;
           <strong>Origen:</strong> XV Máster en Big Data Deportivo (Sports Data Campus)
         </p>
-        <p>Proyecto Fin de Máster centrado en segmentación de perfiles mediante clustering y exploración interactiva para scouting.</p>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Revisa o sustituye el nombre del PDF si usas otro archivo en tu carpeta.</p>
+          <p><strong>Documento:</strong> Memoria PFM en PDF.</p>
           <div class="btn-group">
-            <a class="btn-link" href="./pfm-qatar-2022-scouting.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+            <a class="btn-link" href="./pfm_scouting_qatar_2022_bepro_streamlit.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./pfm-qatar-2022-scouting.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="PFM Scouting Qatar 2022">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./pfm-qatar-2022-scouting.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./pfm_scouting_qatar_2022_bepro_streamlit.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./pfm_scouting_qatar_2022_bepro_streamlit.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
 
       <article id="proyecto-11" class="card">
         <div class="card-header">
-          <h3>Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (Ene – Mar 2024)</h3>
+          <h3>Análisis de Rendimiento y Resultados del Sevilla FC en LaLiga (2024)</h3>
           <div class="card-actions">
             <span class="tag">Python · Eventing</span>
             <button type="button" class="close-btn" data-close="proyecto-11">Cerrar</button>
@@ -955,19 +897,17 @@
         </div>
         <p class="meta">
           <strong>Herramientas:</strong> Python · Eventing &nbsp;|&nbsp;
-          <strong>Periodo:</strong> LaLiga (Ene – Mar 2024) &nbsp;|&nbsp;
           <strong>Origen:</strong> AFECFA
         </p>
-        <p>Evaluación de rendimiento y resultados del Sevilla FC en el tramo enero–marzo de 2024.</p>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Informe en PDF (ajusta el nombre si tu archivo local difiere).</p>
+          <p><strong>Documento:</strong> Informe en PDF.</p>
           <div class="btn-group">
-            <a class="btn-link" href="./sevilla-fc-laliga-ene-mar-2024.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
+            <a class="btn-link" href="./analisis_sevilla_fc_laliga_2024.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./sevilla-fc-laliga-ene-mar-2024.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis de Rendimiento y Resultados del Sevilla FC">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./sevilla-fc-laliga-ene-mar-2024.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./analisis_sevilla_fc_laliga_2024.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./analisis_sevilla_fc_laliga_2024.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
@@ -982,33 +922,17 @@
         </div>
         <p class="meta">
           <strong>Stack:</strong> Python · API-Football v3 · MySQL · Power BI &amp; DAX &nbsp;|&nbsp;
-          <strong>Cobertura:</strong> 27 competiciones · 8.682 partidos · 498 clubes · 540 goleadores &nbsp;|&nbsp;
           <strong>Origen:</strong> Máster en IA Aplicada al Deporte (Sports Data Campus)
         </p>
-        <p>
-          Arquitectura reproducible de ingesta, gobernanza relacional y visualización interactiva para monitorizar
-          competiciones españolas desde LaLiga EA Sports y LaLiga Hypermotion hasta Primera, Segunda y Tercera
-          Federación.
-        </p>
-        <ul class="highlights">
-          <li><strong>Ingesta y trazabilidad:</strong> Extracción automatizada con variables de entorno, reintentos ante 429, logs CSV y deduplicación por <code>fixture_id</code>.</li>
-          <li><strong>Gobernanza en MySQL:</strong> Upserts idempotentes sobre tablas <code>fixtures_2024</code>, <code>leagues_2024</code>, <code>standings_2024</code>, <code>teams_2024</code> y <code>topscorers_2024_clean</code>.</li>
-          <li><strong>Cuadro de mando 16:9 y scouting:</strong> Cuadrantes de eficiencia ofensiva/defensiva, factor campo local/visitante (100 % apiladas) y proyección de goleadores por <code>G/90</code>.</li>
-        </ul>
-        <div class="uses-grid">
-          <div class="use-box"><h4>Factor campo y áreas</h4><p>Contrastar goles a favor/en contra por partido y splits casa/fuera para explicar lideratos y descensos.</p></div>
-          <div class="use-box"><h4>Scouting federativo</h4><p>Detectar perfiles con salto de categoría mediante eficacia normalizada por 90 minutos.</p></div>
-          <div class="use-box"><h4>Reproducibilidad</h4><p>Reutilizar el mismo modelo DAX filtrando por competición o grupo sin duplicar informes.</p></div>
-        </div>
         <div class="action-bar">
-          <p><strong>Documento:</strong> Presentación y memoria del proyecto en PDF (credenciales omitidas).</p>
+          <p><strong>Documento:</strong> Presentación y memoria del proyecto en PDF.</p>
           <div class="btn-group">
             <a class="btn-link" href="./analisis_rfef_2024_2025_api_football.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF en pestaña</a>
           </div>
         </div>
         <div class="pdf-viewer-wrap">
-          <object class="pdf-object" data-src="./analisis_rfef_2024_2025_api_football.pdf#toolbar=1&amp;navpanes=0" type="application/pdf" aria-label="Análisis RFEF Temporada 2024-2025 API-Football">
-            <div class="pdf-fallback">No se pudo cargar el visor integrado. <a class="inline-link" href="./analisis_rfef_2024_2025_api_football.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
+          <object class="pdf-object" data-src="./analisis_rfef_2024_2025_api_football.pdf#toolbar=1&amp;navpanes=0" type="application/pdf">
+            <div class="pdf-fallback"><a class="inline-link" href="./analisis_rfef_2024_2025_api_football.pdf" target="_blank" rel="noopener noreferrer">Abre el PDF aquí</a>.</div>
           </object>
         </div>
       </article>
